@@ -12,12 +12,53 @@ const CARDS = [
   "header",
   "about",
   "stack",
+  "stats",
+  "languages",
+  "streak",
+  "projects-heading",
   "project-awmir",
   "project-gramph",
   "project-factormee",
-  "contrib",
-  "links",
+  "social-instagram",
+  "social-github",
+  "social-linkedin",
+  "social-email",
+  "footer",
 ];
+
+function img(mode, name, alt) {
+  return `<img src="/cards/${mode}/${name}.svg" alt="${alt}" />`;
+}
+
+function assembled(mode) {
+  return `
+    <div class="stack">
+      ${img(mode, "header", "Header")}
+      ${img(mode, "about", "About")}
+      ${img(mode, "stack", "Stack")}
+      <div class="pair">
+        <figure data-mode="${mode}">${img(mode, "stats", "Stats")}</figure>
+        <figure data-mode="${mode}">${img(mode, "languages", "Languages")}</figure>
+      </div>
+      ${img(mode, "streak", "Streak")}
+      ${img(mode, "projects-heading", "Projects")}
+      <div class="pair">
+        <figure data-mode="${mode}">${img(mode, "project-awmir", "AWMIR.IR")}</figure>
+        <figure data-mode="${mode}">${img(mode, "project-gramph", "GRAMPH")}</figure>
+      </div>
+      <div class="pair">
+        <figure data-mode="${mode}">${img(mode, "project-factormee", "Factormee")}</figure>
+        <figure data-mode="${mode}"></figure>
+      </div>
+      <div class="socials">
+        ${img(mode, "social-instagram", "Instagram")}
+        ${img(mode, "social-github", "GitHub")}
+        ${img(mode, "social-linkedin", "LinkedIn")}
+        ${img(mode, "social-email", "Email")}
+      </div>
+      ${img(mode, "footer", "Footer")}
+    </div>`;
+}
 
 function page() {
   const rows = CARDS.map(
@@ -96,6 +137,11 @@ function page() {
     figure[data-mode="dark"] figcaption { color: #8b949e; }
     img { display: block; width: 100%; height: auto; }
     .note { font-size: 12px; color: #656d76; margin-top: 4px; }
+    .stack img { margin-bottom: 12px; }
+    .stack .pair { margin-bottom: 12px; }
+    .stack figure { padding: 0; border: 0; background: transparent; }
+    .socials { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 12px; }
+    .socials img { margin: 0; }
   </style>
 </head>
 <body>
@@ -110,7 +156,16 @@ function page() {
       <button type="button" id="btn-reload">Reload SVGs</button>
     </div>
   </header>
-  <main>${rows}</main>
+  <main>
+    <section class="row">
+      <h2>Assembled profile</h2>
+      <div class="pair">
+        <figure data-mode="light"><figcaption>Light</figcaption>${assembled("light")}</figure>
+        <figure data-mode="dark"><figcaption>Dark</figcaption>${assembled("dark")}</figure>
+      </div>
+    </section>
+    ${rows}
+  </main>
   <script>
     const body = document.body;
     const lightBtn = document.getElementById('btn-light');

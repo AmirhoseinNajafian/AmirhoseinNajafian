@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="132" viewBox="0 0 850 132" role="img" aria-labelledby="title desc">
+  <title id="title">AWMIR contribution streak</title>
+  <desc id="desc">Current streak 1 day. Longest streak 1 day. 5 active days. 53 contributions. Last contribution 2026-12-15.</desc>
+  <defs>
+    <clipPath id="cardClip">
+      <rect width="850" height="132" rx="2" ry="2"/>
+    </clipPath>
+  </defs>
+  <style><![CDATA[
+
+    /* fill-mode: forwards (not both) — during delay the resting frame stays visible.
+       Using both would apply the "from" keyframe during delay and hide content on GitHub. */
+    .fade { opacity: 1; animation: fadeIn 0.55s ease forwards; }
+    .rise { opacity: 1; transform: translateY(0); animation: riseIn 0.6s cubic-bezier(0.22,1,0.36,1) forwards; }
+    .pop { opacity: 1; transform: scale(1); animation: popIn 0.45s cubic-bezier(0.22,1,0.36,1) forwards; }
+    .cell { transform-box: fill-box; transform-origin: center; opacity: 1; transform: scale(1); animation: cellIn 0.35s cubic-bezier(0.22,1,0.36,1) forwards; }
+    .pulse { animation: softPulse 2.8s ease-in-out infinite; }
+    .shine {
+      animation: shineSweep 4.5s ease-in-out infinite;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes riseIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes popIn {
+      from { opacity: 0; transform: scale(0.6); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    @keyframes cellIn {
+      from { opacity: 0; transform: scale(0); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    @keyframes softPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.55; }
+    }
+    @keyframes shineSweep {
+      0%, 70%, 100% { opacity: 0; }
+      80% { opacity: 0.35; }
+      90% { opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .fade, .rise, .pop, .cell, .pulse, .shine {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  
+  ]]></style>
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="850" height="132" fill="#161b22" /><rect x="0" y="0" width="850" height="1" fill="#30363d" /><rect x="0" y="131" width="850" height="1" fill="#30363d" /><rect x="0" y="0" width="1" height="132" fill="#30363d" /><rect x="849" y="0" width="1" height="132" fill="#30363d" /><rect x="8" y="8" width="3" height="3" fill="#f85149" /><rect x="839" y="8" width="3" height="3" fill="#f85149" /><rect x="8" y="121" width="3" height="3" fill="#f85149" /><rect x="839" y="121" width="3" height="3" fill="#f85149" />
+    <text x="24" y="28" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#e6edf3" text-anchor="start" class="fade" >STREAK</text><text x="826" y="28" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="11" font-weight="400" fill="#6e7681" text-anchor="end" class="fade" >last contribution 2026-12-15</text><g class="pop" style="animation-delay:80ms">
+        <rect x="24" y="52" width="11" height="11" fill="#4a1518" />
+        <text x="24" y="92" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="start" >1</text>
+        <text x="24" y="110" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#8b949e" text-anchor="start" >Current streak</text>
+      </g><g class="pop" style="animation-delay:160ms">
+        <rect x="228.5" y="52" width="11" height="11" fill="#9e1a2e" />
+        <text x="228.5" y="92" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="start" >1</text>
+        <text x="228.5" y="110" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#8b949e" text-anchor="start" >Longest streak</text>
+      </g><g class="pop" style="animation-delay:240ms">
+        <rect x="433" y="52" width="11" height="11" fill="#da3633" />
+        <text x="433" y="92" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="start" >5</text>
+        <text x="433" y="110" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#8b949e" text-anchor="start" >Active days</text>
+      </g><g class="pop" style="animation-delay:320ms">
+        <rect x="637.5" y="52" width="11" height="11" fill="#f85149" />
+        <text x="637.5" y="92" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="start" >53</text>
+        <text x="637.5" y="110" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#8b949e" text-anchor="start" >Contributions</text>
+      </g>
+  </g>
+</svg>

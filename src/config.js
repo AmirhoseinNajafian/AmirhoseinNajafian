@@ -72,6 +72,14 @@ export const profile = {
       tags: ["SaaS", "Invoicing", "Productivity"],
     },
   ],
+  /** Verified from api.github.com/users/AmirhoseinNajafian on 2026-12-16. */
+  github: {
+    publicRepos: 3,
+    followers: 1,
+    following: 1,
+  },
+  /** Programming languages I use. Public repos report no language bytes, so this card has no percentages. */
+  languages: ["JavaScript", "HTML5", "CSS3", "Python"],
   links: [
     {
       id: "instagram",
