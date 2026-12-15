@@ -25,7 +25,7 @@
 <tr>
 <td width="49%" valign="top"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/stats.svg" />
-  <img src="./cards/light/stats.svg" width="100%" alt="AWMIR GitHub stats: 3 public repositories, contributions, 1 followers, 1 following" />
+  <img src="./cards/light/stats.svg" width="100%" alt="AWMIR GitHub stats: 3 public repositories, 1 follower, 1 following" />
 </picture></td>
 <td width="49%" valign="top"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/languages.svg" />

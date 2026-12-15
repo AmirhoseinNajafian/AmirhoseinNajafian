@@ -57,6 +57,11 @@
     figure[data-mode="dark"] figcaption { color: #8b949e; }
     img { display: block; width: 100%; height: auto; }
     .note { font-size: 12px; color: #656d76; margin-top: 4px; }
+    .stack img { margin-bottom: 12px; }
+    .stack .pair { margin-bottom: 12px; }
+    .stack figure { padding: 0; border: 0; background: transparent; }
+    .socials { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 12px; }
+    .socials img { margin: 0; }
   </style>
 </head>
 <body>
@@ -72,6 +77,66 @@
     </div>
   </header>
   <main>
+    <section class="row">
+      <h2>Assembled profile</h2>
+      <div class="pair">
+        <figure data-mode="light"><figcaption>Light</figcaption>
+    <div class="stack">
+      <img src="/cards/light/header.svg" alt="Header" />
+      <img src="/cards/light/about.svg" alt="About" />
+      <img src="/cards/light/stack.svg" alt="Stack" />
+      <div class="pair">
+        <figure data-mode="light"><img src="/cards/light/stats.svg" alt="Stats" /></figure>
+        <figure data-mode="light"><img src="/cards/light/languages.svg" alt="Languages" /></figure>
+      </div>
+      <img src="/cards/light/streak.svg" alt="Streak" />
+      <img src="/cards/light/projects-heading.svg" alt="Projects" />
+      <div class="pair">
+        <figure data-mode="light"><img src="/cards/light/project-awmir.svg" alt="AWMIR.IR" /></figure>
+        <figure data-mode="light"><img src="/cards/light/project-gramph.svg" alt="GRAMPH" /></figure>
+      </div>
+      <div class="pair">
+        <figure data-mode="light"><img src="/cards/light/project-factormee.svg" alt="Factormee" /></figure>
+        <figure data-mode="light"></figure>
+      </div>
+      <div class="socials">
+        <img src="/cards/light/social-instagram.svg" alt="Instagram" />
+        <img src="/cards/light/social-github.svg" alt="GitHub" />
+        <img src="/cards/light/social-linkedin.svg" alt="LinkedIn" />
+        <img src="/cards/light/social-email.svg" alt="Email" />
+      </div>
+      <img src="/cards/light/footer.svg" alt="Footer" />
+    </div></figure>
+        <figure data-mode="dark"><figcaption>Dark</figcaption>
+    <div class="stack">
+      <img src="/cards/dark/header.svg" alt="Header" />
+      <img src="/cards/dark/about.svg" alt="About" />
+      <img src="/cards/dark/stack.svg" alt="Stack" />
+      <div class="pair">
+        <figure data-mode="dark"><img src="/cards/dark/stats.svg" alt="Stats" /></figure>
+        <figure data-mode="dark"><img src="/cards/dark/languages.svg" alt="Languages" /></figure>
+      </div>
+      <img src="/cards/dark/streak.svg" alt="Streak" />
+      <img src="/cards/dark/projects-heading.svg" alt="Projects" />
+      <div class="pair">
+        <figure data-mode="dark"><img src="/cards/dark/project-awmir.svg" alt="AWMIR.IR" /></figure>
+        <figure data-mode="dark"><img src="/cards/dark/project-gramph.svg" alt="GRAMPH" /></figure>
+      </div>
+      <div class="pair">
+        <figure data-mode="dark"><img src="/cards/dark/project-factormee.svg" alt="Factormee" /></figure>
+        <figure data-mode="dark"></figure>
+      </div>
+      <div class="socials">
+        <img src="/cards/dark/social-instagram.svg" alt="Instagram" />
+        <img src="/cards/dark/social-github.svg" alt="GitHub" />
+        <img src="/cards/dark/social-linkedin.svg" alt="LinkedIn" />
+        <img src="/cards/dark/social-email.svg" alt="Email" />
+      </div>
+      <img src="/cards/dark/footer.svg" alt="Footer" />
+    </div></figure>
+      </div>
+    </section>
+    
     <section class="row">
       <h2>header</h2>
       <div class="pair">
@@ -266,7 +331,8 @@
           <img src="/cards/dark/footer.svg" alt="footer dark" />
         </figure>
       </div>
-    </section></main>
+    </section>
+  </main>
   <script>
     const body = document.body;
     const lightBtn = document.getElementById('btn-light');
