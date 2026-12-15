@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="198" viewBox="0 0 850 198" role="img" aria-labelledby="title desc">
+  <title id="title">AWMIR tech stack</title>
+  <desc id="desc">HTML5, CSS3, JavaScript, Node.js, Express.js, SQLite, Socket.IO, Git, GitHub, Figma, Python</desc>
+  <defs>
+    <clipPath id="cardClip">
+      <rect width="850" height="198" rx="2" ry="2"/>
+    </clipPath>
+  </defs>
+  <style><![CDATA[
+
+    /* fill-mode: forwards (not both) — during delay the resting frame stays visible.
+       Using both would apply the "from" keyframe during delay and hide content on GitHub. */
+    .fade { opacity: 1; animation: fadeIn 0.55s ease forwards; }
+    .rise { opacity: 1; transform: translateY(0); animation: riseIn 0.6s cubic-bezier(0.22,1,0.36,1) forwards; }
+    .pop { opacity: 1; transform: scale(1); animation: popIn 0.45s cubic-bezier(0.22,1,0.36,1) forwards; }
+    .cell { transform-box: fill-box; transform-origin: center; opacity: 1; transform: scale(1); animation: cellIn 0.35s cubic-bezier(0.22,1,0.36,1) forwards; }
+    .pulse { animation: softPulse 2.8s ease-in-out infinite; }
+    .shine {
+      animation: shineSweep 4.5s ease-in-out infinite;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes riseIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes popIn {
+      from { opacity: 0; transform: scale(0.6); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    @keyframes cellIn {
+      from { opacity: 0; transform: scale(0); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    @keyframes softPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.55; }
+    }
+    @keyframes shineSweep {
+      0%, 70%, 100% { opacity: 0; }
+      80% { opacity: 0.35; }
+      90% { opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .fade, .rise, .pop, .cell, .pulse, .shine {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  
+  ]]></style>
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="850" height="198" fill="#f6f8fa" /><rect x="0" y="0" width="850" height="1" fill="#d0d7de" /><rect x="0" y="197" width="850" height="1" fill="#d0d7de" /><rect x="0" y="0" width="1" height="198" fill="#d0d7de" /><rect x="849" y="0" width="1" height="198" fill="#d0d7de" /><rect x="8" y="8" width="3" height="3" fill="#cf222e" /><rect x="839" y="8" width="3" height="3" fill="#cf222e" /><rect x="8" y="187" width="3" height="3" fill="#cf222e" /><rect x="839" y="187" width="3" height="3" fill="#cf222e" />
+    <text x="24" y="38" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#1f2328" text-anchor="start" class="fade" >STACK</text><text x="826" y="38" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="11" font-weight="400" fill="#8c959f" text-anchor="end" class="fade" >technologies I work with</text><g class="pop" style="animation-delay:100ms">
+        <rect x="24" y="60" width="198" height="36" fill="#ffffff" />
+        <rect x="24" y="60" width="198" height="1" fill="#d0d7de" />
+        <rect x="24" y="95" width="198" height="1" fill="#d0d7de" />
+        <rect x="24" y="60" width="1" height="36" fill="#d0d7de" />
+        <rect x="221" y="60" width="1" height="36" fill="#d0d7de" />
+        <rect x="32" y="72.5" width="11" height="11" fill="#ff8b82" />
+        <text x="51" y="82" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#1f2328" text-anchor="start" >HTML5</text>
+      </g><g class="pop" style="animation-delay:145ms">
+        <rect x="225" y="60" width="198" height="36" fill="#ffffff" />
+        <rect x="225" y="60" width="198" height="1" fill="#d0d7de" />
+        <rect x="225" y="95" width="198" height="1" fill="#d0d7de" />
+        <rect x="225" y="60" width="1" height="36" fill="#d0d7de" />
+        <rect x="422" y="60" width="1" height="36" fill="#d0d7de" />
+        <rect x="233" y="72.5" width="11" height="11" fill="#e5534b" />
+        <text x="252" y="82" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#1f2328" text-anchor="start" >CSS3</text>
+      </g><g class="pop" style="animation-delay:190ms">
+        <rect x="426" y="60" width="198" height="36" fill="#ffffff" />
+        <rect x="426" y="60" width="198" height="1" fill="#d0d7de" />
+        <rect x="426" y="95" width="198" height="1" fill="#d0d7de" />
+        <rect x="426" y="60" width="1" height="36" fill="#d0d7de" />
+        <rect x="623" y="60" width="1" height="36" fill="#d0d7de" />
+        <rect x="434" y="72.5" width="11" height="11" fill="#cf222e" />
+        <text x="453" y="82" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#1f2328" text-anchor="start" >JavaScript</text>
+      </g><g class="pop" style="animation-delay:235ms">
+        <rect x="627" y="60" width="198" height="36" fill="#ffffff" />
+        <rect x="627" y="60" width="198" height="1" fill="#d0d7de" />
+        <rect x="627" y="95" width="198" height="1" fill="#d0d7de" />
+        <rect x="627" y="60" width="1" height="36" fill="#d0d7de" />
+        <rect x="824" y="60" width="1" height="36" fill="#d0d7de" />
+        <rect x="635" y="72.5" width="11" height="11" fill="#ff8b82" />
+        <text x="654" y="82" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#1f2328" text-anchor="start" >Node.js</text>
+      </g><g class="pop" style="animation-delay:280ms">
+        <rect x="24" y="99" width="198" height="36" fill="#ffffff" />
+        <rect x="24" y="99" width="198" height="1" fill="#d0d7de" />
+        <rect x="24" y="134" width="198" height="1" fill="#d0d7de" />
+        <rect x="24" y="99" width="1" height="36" fill="#d0d7de" />
+        <rect x="221" y="99" width="1" height="36" fill="#d0d7de" />
+        <rect x="32" y="111.5" width="11" height="11" fill="#e5534b" />
+        <text x="51" y="121" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#1f2328" text-anchor="start" >Express.js</text>
+      </g><g class="pop" style="animation-delay:325ms">
+        <rect x="225" y="99" width="198" height="36" fill="#ffffff" />
+        <rect x="225" y="99" width="198" height="1" fill="#d0d7de" />
+        <rect x="225" y="134" width="198" height="1" fill="#d0d7de" />
+        <rect x="225" y="99" width="1" height="36" fill="#d0d7de" />
+        <rect x="422" y="99" width="1" height="36" fill="#d0d7de" />
+        <rect x="233" y="111.5" width="11" height="11" fill="#cf222e" />
+        <text x="252" y="121" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#1f2328" text-anchor="start" >SQLite</text>
+      </g><g class="pop" style="animation-delay:370ms">
+        <rect x="426" y="99" width="198" height="36" fill="#ffffff" />
+        <rect x="426" y="99" width="198" height="1" fill="#d0d7de" />
+        <rect x="426" y="134" width="198" height="1" fill="#d0d7de" />
+        <rect x="426" y="99" width="1" height="36" fill="#d0d7de" />
+        <rect x="623" y="99" width="1" height="36" fill="#d0d7de" />
+        <rect x="434" y="111.5" width="11" height="11" fill="#ff8b82" />
+        <text x="453" y="121" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#1f2328" text-anchor="start" >Socket.IO</text>
+      </g><g class="pop" style="animation-delay:415ms">
+        <rect x="627" y="99" width="198" height="36" fill="#ffffff" />
+        <rect x="627" y="99" width="198" height="1" fill="#d0d7de" />
+        <rect x="627" y="134" width="198" height="1" fill="#d0d7de" />
+        <rect x="627" y="99" width="1" height="36" fill="#d0d7de" />
+        <rect x="824" y="99" width="1" height="36" fill="#d0d7de" />
+        <rect x="635" y="111.5" width="11" height="11" fill="#e5534b" />
+        <text x="654" y="121" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#1f2328" text-anchor="start" >Git</text>
+      </g><g class="pop" style="animation-delay:460ms">
+        <rect x="24" y="138" width="198" height="36" fill="#ffffff" />
+        <rect x="24" y="138" width="198" height="1" fill="#d0d7de" />
+        <rect x="24" y="173" width="198" height="1" fill="#d0d7de" />
+        <rect x="24" y="138" width="1" height="36" fill="#d0d7de" />
+        <rect x="221" y="138" width="1" height="36" fill="#d0d7de" />
+        <rect x="32" y="150.5" width="11" height="11" fill="#cf222e" />
+        <text x="51" y="160" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#1f2328" text-anchor="start" >GitHub</text>
+      </g><g class="pop" style="animation-delay:505ms">
+        <rect x="225" y="138" width="198" height="36" fill="#ffffff" />
+        <rect x="225" y="138" width="198" height="1" fill="#d0d7de" />
+        <rect x="225" y="173" width="198" height="1" fill="#d0d7de" />
+        <rect x="225" y="138" width="1" height="36" fill="#d0d7de" />
+        <rect x="422" y="138" width="1" height="36" fill="#d0d7de" />
+        <rect x="233" y="150.5" width="11" height="11" fill="#ff8b82" />
+        <text x="252" y="160" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#1f2328" text-anchor="start" >Figma</text>
+      </g><g class="pop" style="animation-delay:550ms">
+        <rect x="426" y="138" width="198" height="36" fill="#ffffff" />
+        <rect x="426" y="138" width="198" height="1" fill="#d0d7de" />
+        <rect x="426" y="173" width="198" height="1" fill="#d0d7de" />
+        <rect x="426" y="138" width="1" height="36" fill="#d0d7de" />
+        <rect x="623" y="138" width="1" height="36" fill="#d0d7de" />
+        <rect x="434" y="150.5" width="11" height="11" fill="#e5534b" />
+        <text x="453" y="160" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#1f2328" text-anchor="start" >Python</text>
+      </g>
+  </g>
+</svg>

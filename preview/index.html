@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AWMIR — SVG card preview</title>
+  <style>
+    :root { color-scheme: light dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif;
+      background: #e6edf3;
+      color: #1f2328;
+    }
+    body.dark-page { background: #010409; color: #e6edf3; }
+    header {
+      position: sticky; top: 0; z-index: 10;
+      display: flex; gap: 12px; align-items: center; justify-content: space-between;
+      padding: 14px 20px;
+      background: rgba(255,255,255,0.92);
+      border-bottom: 1px solid #d0d7de;
+      backdrop-filter: blur(8px);
+    }
+    body.dark-page header {
+      background: rgba(13,17,23,0.92);
+      border-bottom-color: #30363d;
+    }
+    h1 { font-size: 15px; margin: 0; font-weight: 700; letter-spacing: 0.02em; }
+    .controls { display: flex; gap: 8px; flex-wrap: wrap; }
+    button {
+      border: 1px solid #d0d7de;
+      background: #f6f8fa;
+      color: inherit;
+      padding: 6px 10px;
+      font: inherit;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    body.dark-page button { background: #161b22; border-color: #30363d; }
+    button.active { outline: 2px solid #cf222e; outline-offset: 1px; }
+    main { max-width: 920px; margin: 0 auto; padding: 24px 16px 64px; }
+    .row { margin-bottom: 28px; }
+    h2 {
+      font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase;
+      color: #656d76; margin: 0 0 10px;
+    }
+    body.dark-page h2 { color: #8b949e; }
+    .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    @media (max-width: 800px) { .pair { grid-template-columns: 1fr; } }
+    figure { margin: 0; padding: 12px; border: 1px solid #d0d7de; background: #ffffff; }
+    figure[data-mode="dark"] { background: #0d1117; border-color: #30363d; }
+    figcaption {
+      font-size: 10px; letter-spacing: 0.06em; text-transform: uppercase;
+      margin-bottom: 8px; color: #656d76;
+    }
+    figure[data-mode="dark"] figcaption { color: #8b949e; }
+    img { display: block; width: 100%; height: auto; }
+    .note { font-size: 12px; color: #656d76; margin-top: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>AWMIR · square SVG cards</h1>
+      <div class="note">GitHub-width preview · light &amp; dark side by side</div>
+    </div>
+    <div class="controls">
+      <button type="button" id="btn-light" class="active">Page: light</button>
+      <button type="button" id="btn-dark">Page: dark</button>
+      <button type="button" id="btn-reload">Reload SVGs</button>
+    </div>
+  </header>
+  <main>
+    <section class="row">
+      <h2>header</h2>
+      <div class="pair">
+        <figure data-mode="light">
+          <figcaption>Light</figcaption>
+          <img src="/cards/light/header.svg" alt="header light" />
+        </figure>
+        <figure data-mode="dark">
+          <figcaption>Dark</figcaption>
+          <img src="/cards/dark/header.svg" alt="header dark" />
+        </figure>
+      </div>
+    </section>
+    <section class="row">
+      <h2>about</h2>
+      <div class="pair">
+        <figure data-mode="light">
+          <figcaption>Light</figcaption>
+          <img src="/cards/light/about.svg" alt="about light" />
+        </figure>
+        <figure data-mode="dark">
+          <figcaption>Dark</figcaption>
+          <img src="/cards/dark/about.svg" alt="about dark" />
+        </figure>
+      </div>
+    </section>
+    <section class="row">
+      <h2>stack</h2>
+      <div class="pair">
+        <figure data-mode="light">
+          <figcaption>Light</figcaption>
+          <img src="/cards/light/stack.svg" alt="stack light" />
+        </figure>
+        <figure data-mode="dark">
+          <figcaption>Dark</figcaption>
+          <img src="/cards/dark/stack.svg" alt="stack dark" />
+        </figure>
+      </div>
+    </section>
+    <section class="row">
+      <h2>project-awmir</h2>
+      <div class="pair">
+        <figure data-mode="light">
+          <figcaption>Light</figcaption>
+          <img src="/cards/light/project-awmir.svg" alt="project-awmir light" />
+        </figure>
+        <figure data-mode="dark">
+          <figcaption>Dark</figcaption>
+          <img src="/cards/dark/project-awmir.svg" alt="project-awmir dark" />
+        </figure>
+      </div>
+    </section>
+    <section class="row">
+      <h2>project-gramph</h2>
+      <div class="pair">
+        <figure data-mode="light">
+          <figcaption>Light</figcaption>
+          <img src="/cards/light/project-gramph.svg" alt="project-gramph light" />
+        </figure>
+        <figure data-mode="dark">
+          <figcaption>Dark</figcaption>
+          <img src="/cards/dark/project-gramph.svg" alt="project-gramph dark" />
+        </figure>
+      </div>
+    </section>
+    <section class="row">
+      <h2>project-factormee</h2>
+      <div class="pair">
+        <figure data-mode="light">
+          <figcaption>Light</figcaption>
+          <img src="/cards/light/project-factormee.svg" alt="project-factormee light" />
+        </figure>
+        <figure data-mode="dark">
+          <figcaption>Dark</figcaption>
+          <img src="/cards/dark/project-factormee.svg" alt="project-factormee dark" />
+        </figure>
+      </div>
+    </section>
+    <section class="row">
+      <h2>contrib</h2>
+      <div class="pair">
+        <figure data-mode="light">
+          <figcaption>Light</figcaption>
+          <img src="/cards/light/contrib.svg" alt="contrib light" />
+        </figure>
+        <figure data-mode="dark">
+          <figcaption>Dark</figcaption>
+          <img src="/cards/dark/contrib.svg" alt="contrib dark" />
+        </figure>
+      </div>
+    </section>
+    <section class="row">
+      <h2>links</h2>
+      <div class="pair">
+        <figure data-mode="light">
+          <figcaption>Light</figcaption>
+          <img src="/cards/light/links.svg" alt="links light" />
+        </figure>
+        <figure data-mode="dark">
+          <figcaption>Dark</figcaption>
+          <img src="/cards/dark/links.svg" alt="links dark" />
+        </figure>
+      </div>
+    </section></main>
+  <script>
+    const body = document.body;
+    const lightBtn = document.getElementById('btn-light');
+    const darkBtn = document.getElementById('btn-dark');
+    lightBtn.onclick = () => {
+      body.classList.remove('dark-page');
+      lightBtn.classList.add('active');
+      darkBtn.classList.remove('active');
+    };
+    darkBtn.onclick = () => {
+      body.classList.add('dark-page');
+      darkBtn.classList.add('active');
+      lightBtn.classList.remove('active');
+    };
+    document.getElementById('btn-reload').onclick = () => {
+      document.querySelectorAll('img').forEach((img) => {
+        const u = new URL(img.src);
+        u.searchParams.set('t', Date.now());
+        img.src = u.toString();
+      });
+    };
+  </script>
+</body>
+</html>

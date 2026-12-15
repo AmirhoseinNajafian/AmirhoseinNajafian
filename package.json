@@ -1,0 +1,16 @@
+{
+  "name": "amirhosein-najafian-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Animated square SVG cards for the AmirhoseinNajafian GitHub profile README",
+  "scripts": {
+    "generate": "node src/generate.js",
+    "validate": "node src/validate.js",
+    "preview": "node src/preview.js",
+    "build": "node src/generate.js && node src/validate.js && node src/preview.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

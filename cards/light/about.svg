@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="308" viewBox="0 0 850 308" role="img" aria-labelledby="title desc">
+  <title id="title">About AWMIR</title>
+  <desc id="desc">Building independent digital products and developing my personal platform, AWMIR.IR. Learning full-stack web development, backend engineering, JavaScript, Node.js, and database management. Built Factormee, a Persian invoice management platform, and worked on music and content platforms such as GRAMPH. Started exploring programming and building web projects in 2025.</desc>
+  <defs>
+    <clipPath id="cardClip">
+      <rect width="850" height="308" rx="2" ry="2"/>
+    </clipPath>
+  </defs>
+  <style><![CDATA[
+
+    /* fill-mode: forwards (not both) — during delay the resting frame stays visible.
+       Using both would apply the "from" keyframe during delay and hide content on GitHub. */
+    .fade { opacity: 1; animation: fadeIn 0.55s ease forwards; }
+    .rise { opacity: 1; transform: translateY(0); animation: riseIn 0.6s cubic-bezier(0.22,1,0.36,1) forwards; }
+    .pop { opacity: 1; transform: scale(1); animation: popIn 0.45s cubic-bezier(0.22,1,0.36,1) forwards; }
+    .cell { transform-box: fill-box; transform-origin: center; opacity: 1; transform: scale(1); animation: cellIn 0.35s cubic-bezier(0.22,1,0.36,1) forwards; }
+    .pulse { animation: softPulse 2.8s ease-in-out infinite; }
+    .shine {
+      animation: shineSweep 4.5s ease-in-out infinite;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes riseIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes popIn {
+      from { opacity: 0; transform: scale(0.6); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    @keyframes cellIn {
+      from { opacity: 0; transform: scale(0); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    @keyframes softPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.55; }
+    }
+    @keyframes shineSweep {
+      0%, 70%, 100% { opacity: 0; }
+      80% { opacity: 0.35; }
+      90% { opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .fade, .rise, .pop, .cell, .pulse, .shine {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  
+  ]]></style>
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="850" height="308" fill="#f6f8fa" /><rect x="0" y="0" width="850" height="1" fill="#d0d7de" /><rect x="0" y="307" width="850" height="1" fill="#d0d7de" /><rect x="0" y="0" width="1" height="308" fill="#d0d7de" /><rect x="849" y="0" width="1" height="308" fill="#d0d7de" /><rect x="8" y="8" width="3" height="3" fill="#cf222e" /><rect x="839" y="8" width="3" height="3" fill="#cf222e" /><rect x="8" y="297" width="3" height="3" fill="#cf222e" /><rect x="839" y="297" width="3" height="3" fill="#cf222e" />
+    <text x="24" y="38" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#1f2328" text-anchor="start" class="fade" >ABOUT.md</text><text x="826" y="38" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="11" font-weight="400" fill="#8c959f" text-anchor="end" class="fade" >newest first</text><g class="cell" style="animation-delay:40ms"><rect x="24" y="44" width="4" height="4" fill="#cf222e" /></g><g class="cell" style="animation-delay:70ms"><rect x="38" y="44" width="4" height="4" fill="#eaeef2" /></g><g class="cell" style="animation-delay:100ms"><rect x="52" y="44" width="4" height="4" fill="#eaeef2" /></g><g class="cell" style="animation-delay:130ms"><rect x="66" y="44" width="4" height="4" fill="#cf222e" /></g><g class="cell" style="animation-delay:160ms"><rect x="80" y="44" width="4" height="4" fill="#eaeef2" /></g><g class="cell" style="animation-delay:190ms"><rect x="94" y="44" width="4" height="4" fill="#eaeef2" /></g><g class="cell" style="animation-delay:220ms"><rect x="108" y="44" width="4" height="4" fill="#cf222e" /></g><g class="cell" style="animation-delay:250ms"><rect x="122" y="44" width="4" height="4" fill="#eaeef2" /></g><g class="cell" style="animation-delay:280ms"><rect x="136" y="44" width="4" height="4" fill="#eaeef2" /></g><g class="cell" style="animation-delay:310ms"><rect x="150" y="44" width="4" height="4" fill="#cf222e" /></g><g class="cell" style="animation-delay:340ms"><rect x="164" y="44" width="4" height="4" fill="#eaeef2" /></g><g class="cell" style="animation-delay:370ms"><rect x="178" y="44" width="4" height="4" fill="#eaeef2" /></g><g class="rise" style="animation-delay:120ms"><rect x="24" y="42" width="11" height="11" fill="#cf222e" /><rect x="28" y="53" width="3" height="58" fill="#eaeef2"/><text x="45" y="50" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="11" font-weight="600" fill="#cf222e" text-anchor="start" >commit a4f2c1</text><text x="45" y="66" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="12" font-weight="400" fill="#424a53" text-anchor="start" >Building independent digital products and developing my personal platform,</text><text x="45" y="82" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="12" font-weight="400" fill="#424a53" text-anchor="start" >AWMIR.IR.</text></g><g class="rise" style="animation-delay:210ms"><rect x="24" y="104" width="11" height="11" fill="#cf222e" /><rect x="28" y="115" width="3" height="58" fill="#eaeef2"/><text x="45" y="112" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="11" font-weight="600" fill="#cf222e" text-anchor="start" >commit 9b81e0</text><text x="45" y="128" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="12" font-weight="400" fill="#424a53" text-anchor="start" >Learning full-stack web development, backend engineering, JavaScript,</text><text x="45" y="144" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="12" font-weight="400" fill="#424a53" text-anchor="start" >Node.js, and database management.</text></g><g class="rise" style="animation-delay:300ms"><rect x="24" y="166" width="11" height="11" fill="#cf222e" /><rect x="28" y="177" width="3" height="58" fill="#eaeef2"/><text x="45" y="174" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="11" font-weight="600" fill="#cf222e" text-anchor="start" >commit 3c7d55</text><text x="45" y="190" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="12" font-weight="400" fill="#424a53" text-anchor="start" >Built Factormee, a Persian invoice management platform, and worked on music</text><text x="45" y="206" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="12" font-weight="400" fill="#424a53" text-anchor="start" >and content platforms such as GRAMPH.</text></g><g class="rise" style="animation-delay:390ms"><rect x="24" y="228" width="11" height="11" fill="#cf222e" /><text x="45" y="236" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="11" font-weight="600" fill="#cf222e" text-anchor="start" >commit 1e0a09</text><text x="45" y="252" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="12" font-weight="400" fill="#424a53" text-anchor="start" >Started exploring programming and building web projects in 2025.</text></g>
+  </g>
+</svg>
