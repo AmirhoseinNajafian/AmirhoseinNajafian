@@ -1,182 +1,254 @@
 <div align="center">
 
-<img src="Awmir banner.webp" width="100%" style="border-radius:16px;" alt="Awmir Banner"/>
-
-
-
-# 👋 Hi, I'm AWMIR
-
-### Software Engineer • AI Developer • Creative Technologist
-
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=ffffff&center=true&vCenter=true&width=700&lines=Software+Engineer;AI+Developer;Backend+Developer;Creative+Technologist;Building+Modern+Digital+Experiences" />
+<img src="./assets/awmir-banner.webp" width="100%" alt="AWMIR Banner"/>
 
 <br>
 
-<p>
-Building modern software, AI systems, interactive experiences and creative digital products.
-</p>
-
-<br>
-
-<a href="https://instagram.com/prod.awmir">
-<img src="https://img.shields.io/badge/Instagram-E1306C?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-
-<a href="https://t.me/Awmiirram">
-<img src="https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white"/>
-</a>
-
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=awmirhoseinnajafian@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=3000&pause=1000&color=FF3030&center=true&vCenter=true&width=650&height=50&lines=SOFTWARE+ENGINEER;AI+DEVELOPER;CREATIVE+TECHNOLOGIST;BUILDING+THE+FUTURE" />
 
 </div>
 
----
+<br>
 
-# 🚀 About Me
+<table border="0">
+<tr>
+<td width="35%" valign="top">
 
-I'm a multidisciplinary **Software Engineer** passionate about transforming ideas into scalable digital products.
+<img src="./assets/awmir-pixel.png" width="100%" alt="AWMIR Pixel Portrait"/>
 
-My work combines:
+</td>
+<td width="65%" valign="middle">
 
-- 💻 Software Engineering
-- 🤖 Artificial Intelligence
-- 🌐 Web Development
-- 🎮 Unreal Engine
-- 🎨 3D Design
-- 🎬 Professional Video Editing
-- 🎵 Music Production
+# AWMIR
 
-I enjoy creating software that is clean, scalable, maintainable and visually polished.
+### AMIRHOSEIN NAJAFIAN
 
----
+**SOFTWARE ENGINEER / AI DEVELOPER**
 
-# 💻 Core Expertise
+Building modern software, intelligent systems and creative digital experiences.
 
-- 🌐 Full Stack Development
-- ⚙️ Backend Engineering
-- 🤖 Artificial Intelligence
-- 🎮 Unreal Engine Development
-- 🎨 Blender & 3D Modeling
-- 🎬 Motion Graphics
-- 🎵 Music Production
-- ☁️ REST APIs
-- 🏗 Software Architecture
+I combine engineering, technology and creativity to transform ideas into meaningful digital products.
 
----
+<br>
 
-# 🛠 Tech Stack
+<a href="https://github.com/AmirhoseinNajafian">
+<img src="https://img.shields.io/badge/GITHUB-FF3030?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://awmir.ir">
+<img src="https://img.shields.io/badge/WEBSITE-111111?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
 
-### Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,js,cs,html,css,sql"/>
-</p>
-
-### Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=django,fastapi"/>
-</p>
-
-### Frontend
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js"/>
-</p>
-
-### Database
-
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,sqlite"/>
-</p>
-
-### Creative
-
-<p>
-<img src="https://skillicons.dev/icons?i=blender"/>
-</p>
-
-**Also Experienced With**
-
-- Unreal Engine
-- After Effects
-- Premiere Pro
-- DaVinci Resolve
-
-### Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,linux,vscode"/>
-</p>
+</td>
+</tr>
+</table>
 
 ---
-
-# 🔥 GitHub Streak
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=AWMIR&theme=github-dark-blue&hide_border=true"/>
-
-</p>
-
----
-
-# 🎯 Current Focus
-
-- Artificial Intelligence
-- Software Architecture
-- Backend Systems
-- Open Source
-- Creative Technology
-- Scalable Applications
-
----
-
-# 🎬 Creative Journey
-
-Beyond software engineering, I collaborate with creators on:
-
-- Professional Video Editing
-- Motion Graphics
-- Music Production
-- Creative Technology
-
-I believe technology and creativity are two sides of the same process.
-
----
-
-# 💡 Philosophy
-
-> Simplicity creates elegance.
->
-> Great software is built through clean architecture, creativity and attention to detail.
-
----
-
-# 📫 Contact
-
-I'm always open to:
-
-- Freelance Projects
-- Startup Collaboration
-- AI Projects
-- Open Source Contributions
-- Creative Technology
 
 <div align="center">
 
-<a href="https://instagram.com/prod.awmir">
-<img src="https://img.shields.io/badge/Instagram-Follow-E1306C?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
+## `01 / ABOUT ME`
 
-<a href="https://t.me/Awmiirram">
-<img src="https://img.shields.io/badge/Telegram-Message-229ED9?style=for-the-badge&logo=telegram&logoColor=white"/>
-</a>
-
-<a href="mailto:awmirhoseinnajafian@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-2563EB?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+**ENGINEERING MEETS CREATIVITY**
 
 </div>
+
+I'm a multidisciplinary Software Engineer passionate about developing modern applications, exploring artificial intelligence and creating innovative digital products.
+
+My interests extend beyond traditional software development, combining technical engineering with visual design and creative production.
+
+- Software Engineering
+- Artificial Intelligence
+- Full Stack Development
+- Backend Engineering
+- Unreal Engine
+- 3D Design & Modeling
+- Professional Video Editing
+- Motion Graphics
+- Music Production
+
+---
+
+<div align="center">
+
+## `02 / TECHNICAL ARSENAL`
+
+`LANGUAGES · FRAMEWORKS · TOOLS`
+
+</div>
+
+### PROGRAMMING LANGUAGES
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,js,cs,html,css,sql&theme=dark"/>
+</p>
+
+### BACKEND ENGINEERING
+
+<p>
+<img src="https://skillicons.dev/icons?i=django,fastapi&theme=dark"/>
+</p>
+
+### FRONTEND DEVELOPMENT
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark"/>
+</p>
+
+### DATABASE SYSTEMS
+
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,sqlite&theme=dark"/>
+</p>
+
+### CREATIVE TECHNOLOGY
+
+<p>
+<img src="https://skillicons.dev/icons?i=blender,unreal&theme=dark"/>
+</p>
+
+**ADDITIONAL CREATIVE TOOLS**
+
+`AFTER EFFECTS` · `PREMIERE PRO` · `DAVINCI RESOLVE`
+
+### DEVELOPMENT ENVIRONMENT
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,linux,vscode&theme=dark"/>
+</p>
+
+---
+
+<div align="center">
+
+## `03 / GITHUB ACTIVITY`
+
+**CODE. BUILD. REPEAT.**
+
+</div>
+
+<p align="center">
+<img width="100%" src="https://streak-stats.demolab.com?user=AmirhoseinNajafian&theme=dark&hide_border=true&background=080808&ring=FF3030&fire=FF3030&currStreakLabel=FF3030&sideLabels=FF3030&dates=888888"/>
+</p>
+
+<p align="center">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=AmirhoseinNajafian&show_icons=true&hide_border=true&bg_color=080808&title_color=FF3030&icon_color=FF3030&text_color=DDDDDD&rank_icon=github"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmirhoseinNajafian&layout=compact&hide_border=true&bg_color=080808&title_color=FF3030&text_color=DDDDDD"/>
+</p>
+
+---
+
+<div align="center">
+
+## `04 / SELECTED PROJECTS`
+
+**IDEAS INTO DIGITAL PRODUCTS**
+
+</div>
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+### AWMIR.IR
+
+Personal Music & Content Platform.
+
+`WEB DEVELOPMENT` `BACKEND`
+
+[VISIT PROJECT](https://awmir.ir)
+
+</td>
+<td width="50%" valign="top">
+
+### GRAMPH
+
+A modern music platform focused on immersive listening experiences.
+
+`MUSIC` `WEB PLATFORM`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### FACTORMEE
+
+A Persian online invoicing platform.
+
+`SAAS` `WEB DEVELOPMENT`
+
+[VISIT WEBSITE](https://factormee.ir)
+
+</td>
+<td width="50%" valign="top">
+
+### OOPSS
+
+A digital archive exploring technology and product failures.
+
+`TECHNOLOGY` `DIGITAL ARCHIVE`
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+## `05 / CURRENT OPERATIONS`
+
+</div>
+
+```text
+[01] ARTIFICIAL INTELLIGENCE
+[02] SOFTWARE ARCHITECTURE
+[03] BACKEND SYSTEMS
+[04] SCALABLE APPLICATIONS
+[05] CREATIVE TECHNOLOGY
+[06] OPEN SOURCE
+
+---
+
+<div align="center">"06 / BEYOND CODE"
+
+</div>Technology is only one part of my creative journey.
+
+I also explore the world of visual storytelling, digital production and sound.
+
+- Professional Video Editing
+- Motion Graphics
+- 3D Modeling
+- Music Production
+- Creative Direction
+
+Engineering gives ideas structure. Creativity gives them identity.
+
+---
+
+<div align="center">"07 / PHILOSOPHY"
+
+<br>SIMPLICITY CREATES ELEGANCE.
+
+<sub>Great software is built through clean architecture, creativity and attention to detail.</sub>
+
+<br><br>
+
+---
+
+"08 / CONNECT WITH ME"
+
+LET'S BUILD SOMETHING MEANINGFUL.
+
+<br><a href="https://instagram.com/prod.awmir">
+<img src="https://img.shields.io/badge/INSTAGRAM-FF3030?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a><a href="https://t.me/Awmiirram">
+<img src="https://img.shields.io/badge/TELEGRAM-111111?style=for-the-badge&logo=telegram&logoColor=white"/>
+</a><a href="mailto:awmirhoseinnajafian@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-FF3030?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a><br><br>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=080808&section=footer&text=AWMIR&fontColor=FF3030&fontSize=35&animation=fadeIn" width="100%"/><sub>DESIGNED & BUILT BY AWMIR</sub>
+
+</div>
+```
