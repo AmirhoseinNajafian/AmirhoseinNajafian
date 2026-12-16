@@ -19,6 +19,8 @@ import { renderHeading, renderFooter, renderSocial } from "./cards/chrome.js";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 
+const isWide = (i) => i === profile.projects.length - 1 && profile.projects.length % 2 === 1;
+
 function picture(name, alt, width = "100%") {
   return `<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/${name}.svg" />
@@ -26,26 +28,23 @@ function picture(name, alt, width = "100%") {
 </picture>`;
 }
 
+// No whitespace inside <a>: GitHub would draw it as a stray underline beside the card.
 function linkedPicture(href, name, alt, width = "100%") {
-  return `<a href="${href}">
-  ${picture(name, alt, width)}
-</a>`;
+  return `<a href="${href}">${picture(name, alt, width).replace(/\n\s*/g, "")}</a>`;
 }
 
 function buildReadme() {
   const who = `${profile.name}, ${profile.role}, ${profile.location}`;
   const g = profile.github;
   const projects = profile.projects
-    .map((p) => linkedPicture(p.url, `project-${p.id}`, `${p.name}: ${p.description}`, "49%"))
+    .map((p, i) => linkedPicture(p.url, `project-${p.id}`, `${p.name}: ${p.description}`, isWide(i) ? "100%" : "49%"))
     .join("\n");
   const socials = profile.links
     .map((link) => linkedPicture(link.url, `social-${link.id}`, link.label, "23%"))
     .join("\n");
-  const textLinks = profile.links.map((l) => `<a href="${l.url}">${l.label}</a>`).join(" &nbsp; ");
 
   const sections = [
     picture("header", `Square-pixel portrait of ${profile.fullName}. ${who}. ${profile.intro}`),
-    `<p>${textLinks}</p>`,
     picture("about", `About me: ${profile.about.map((c) => c.message).join(" ")}`),
     picture("stack", `Tech stack: ${profile.stack.join(", ")}`),
     [
@@ -91,7 +90,7 @@ async function main() {
       ["footer", renderFooter(profile, palette)],
       ...profile.projects.map((p, i) => [
         `project-${p.id}`,
-        renderProject(p, palette, i),
+        renderProject(p, palette, i, isWide(i)),
       ]),
       ...profile.links.map((link) => [
         `social-${link.id}`,

@@ -1,4 +1,6 @@
-import { FONT, PAD, RADIUS } from "../theme.js";
+import { FONT, PAD } from "../theme.js";
+
+const CARD_RADIUS = 12;
 
 export function esc(value) {
   return String(value)
@@ -58,23 +60,14 @@ export function pixelBorder(x, y, w, h, color, t = 1) {
   ].join("");
 }
 
-/** Decorative corner squares — contribution-graph motif. */
-export function cornerMarks(w, h, color, size = 4) {
-  const o = 8;
-  return [
-    square(o, o, size, color),
-    square(w - o - size, o, size, color),
-    square(o, h - o - size, size, color),
-    square(w - o - size, h - o - size, size, color),
-  ].join("");
+/** Rounded tile with a 1px border that stays inside its box. */
+export function panel(x, y, w, h, fill, stroke, r = 8) {
+  return `<rect x="${x + 0.5}" y="${y + 0.5}" width="${w - 1}" height="${h - 1}" rx="${r}" fill="${fill}" stroke="${stroke}"/>`;
 }
 
+/** Decorative corner squares — contribution-graph motif. */
 export function cardShell(palette, w, h) {
-  return [
-    rect(0, 0, w, h, palette.card),
-    pixelBorder(0, 0, w, h, palette.border, 1),
-    cornerMarks(w, h, palette.accent, 3),
-  ].join("");
+  return panel(0, 0, w, h, palette.card, palette.border, CARD_RADIUS);
 }
 
 /**
@@ -88,7 +81,7 @@ export function svgDoc({ width, height, title, desc, css, body, palette }) {
   <desc id="desc">${esc(desc)}</desc>
   <defs>
     <clipPath id="cardClip">
-      <rect width="${width}" height="${height}" rx="${RADIUS}" ry="${RADIUS}"/>
+      <rect width="${width}" height="${height}" rx="${CARD_RADIUS}" ry="${CARD_RADIUS}"/>
     </clipPath>
   </defs>
   <style><![CDATA[

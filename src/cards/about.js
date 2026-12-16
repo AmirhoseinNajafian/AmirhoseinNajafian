@@ -1,82 +1,32 @@
-import { WIDTH, PAD, CELL, GAP, MONO } from "../theme.js";
-import { svgDoc, text, square, wrap } from "../lib/svg.js";
+import { WIDTH, PAD, CELL, MONO } from "../theme.js";
+import { svgDoc, text, square, panel, wrap } from "../lib/svg.js";
 import { baseMotionCss, delayStyle } from "../lib/motion.js";
 
+const GAP_T = 14;
+const TILE_H = 94;
+
 export function renderAbout(profile, palette) {
-  const commits = profile.about;
-  const top = PAD + 46;
-  const rows = [];
-
-  let yCursor = top;
-  commits.forEach((c, i) => {
-    const msgLines = wrap(c.message, 76);
-    const blockH = 20 + msgLines.length * 16 + 10;
-    const y = yCursor;
-    const delay = 120 + i * 90;
-    rows.push(`<g class="rise" ${delayStyle(delay)}>`);
-    rows.push(square(PAD, y - 10, CELL, palette.accent));
-    if (i < commits.length - 1) {
-      rows.push(
-        `<rect x="${PAD + 4}" y="${y - 10 + CELL}" width="3" height="${blockH - 4}" fill="${palette.grid}"/>`
-      );
-    }
-    rows.push(
-      text(`commit ${c.hash}`, PAD + CELL + 10, y - 2, {
-        size: 11,
-        fill: palette.accent,
-        family: MONO,
-        weight: 600,
-      })
-    );
-    msgLines.forEach((line, li) => {
-      rows.push(
-        text(line, PAD + CELL + 10, y + 14 + li * 16, {
-          size: 12,
-          fill: palette.soft,
-          family: MONO,
-        })
-      );
-    });
-    rows.push(`</g>`);
-    yCursor += blockH;
+  const top = PAD + 32;
+  const tileW = (WIDTH - PAD * 2 - GAP_T) / 2;
+  const tiles = profile.about.map((commit, i) => {
+    const x = PAD + (i % 2) * (tileW + GAP_T);
+    const y = top + Math.floor(i / 2) * (TILE_H + GAP_T);
+    return `<g class="rise" ${delayStyle(120 + i * 110)}>${[
+      panel(x, y, tileW, TILE_H, palette.bg, palette.border, 10),
+      square(x + 16, y + 16, CELL, palette.levels[4 - (i % 3)], 'rx="2.5"'),
+      text(`commit ${commit.hash}`, x + 36, y + 25, { size: 11, weight: 600, fill: palette.accent, family: MONO }),
+      ...wrap(commit.message, 56).map((line, n) => text(line, x + 16, y + 50 + n * 18, { size: 13, fill: palette.soft })),
+    ].join("")}</g>`;
   });
-
-  const height = yCursor + PAD;
-
-  const body = [
-    text("ABOUT.md", PAD, PAD + 14, {
-      size: 12,
-      weight: 700,
-      fill: palette.ink,
-      family: MONO,
-      cls: "fade",
-    }),
-    text("about me", WIDTH - PAD, PAD + 14, {
-      size: 11,
-      fill: palette.faint,
-      anchor: "end",
-      family: MONO,
-      cls: "fade",
-    }),
-    // top accent bar of squares
-    Array.from({ length: 12 }, (_, i) =>
-      `<g class="cell" ${delayStyle(40 + i * 30)}>${square(
-        PAD + i * (CELL + GAP),
-        PAD + 20,
-        4,
-        i % 3 === 0 ? palette.accent : palette.grid
-      )}</g>`
-    ).join(""),
-    ...rows,
-  ].join("");
+  const rows = Math.ceil(profile.about.length / 2);
 
   return svgDoc({
     width: WIDTH,
-    height,
+    height: top + rows * TILE_H + (rows - 1) * GAP_T + PAD,
     title: `About ${profile.name}`,
-    desc: commits.map((c) => c.message).join(" "),
+    desc: profile.about.map((c) => c.message).join(" "),
     css: baseMotionCss(),
-    body,
+    body: text("ABOUT.md", PAD, PAD + 14, { size: 12, weight: 700, fill: palette.ink, family: MONO }) + tiles.join(""),
     palette,
   });
 }

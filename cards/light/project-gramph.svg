@@ -4,16 +4,18 @@
   <desc id="desc">GRAMPH. A music streaming and discovery platform focused on creating a clean and enjoyable music experience.</desc>
   <defs>
     <clipPath id="cardClip">
-      <rect width="418" height="200" rx="2" ry="2"/>
+      <rect width="418" height="200" rx="12" ry="12"/>
     </clipPath>
   </defs>
   <style><![CDATA[
 
     /* backwards: hold the first frame during the delay so nothing flashes before building. */
-    .fade { opacity: 1; animation: fadeIn 0.55s ease backwards; }
-    .rise { opacity: 1; transform: translateY(0); animation: riseIn 0.6s cubic-bezier(0.22,1,0.36,1) backwards; }
-    .pop { opacity: 1; transform: scale(1); animation: popIn 0.45s cubic-bezier(0.22,1,0.36,1) backwards; }
+    .fade { opacity: 1; animation: fadeIn 0.8s ease backwards; }
+    .rise { opacity: 1; transform: translateY(0); animation: riseIn 0.8s cubic-bezier(0.22,1,0.36,1) backwards; }
+    .pop { transform-box: fill-box; transform-origin: center; opacity: 1; transform: scale(1); animation: popIn 0.7s cubic-bezier(0.22,1,0.36,1) backwards; }
     .cell { transform-box: fill-box; transform-origin: center; opacity: 1; transform: scale(1); animation: cellIn 0.35s cubic-bezier(0.22,1,0.36,1) backwards; }
+    .build { animation: fadeIn 0.8s ease backwards, glint 8s ease-in-out infinite; }
+    @keyframes glint { 0%, 8%, 100% { opacity: 1; } 4% { opacity: 0.55; } }
     .pulse { animation: softPulse 2.8s ease-in-out infinite; }
     .shine {
       animation: shineSweep 4.5s ease-in-out infinite;
@@ -27,7 +29,7 @@
       to { opacity: 1; transform: translateY(0); }
     }
     @keyframes popIn {
-      from { opacity: 0; transform: scale(0.6); }
+      from { opacity: 0; transform: scale(0.9); }
       to { opacity: 1; transform: scale(1); }
     }
     @keyframes cellIn {
@@ -44,7 +46,7 @@
       90% { opacity: 0; }
     }
     @media (prefers-reduced-motion: reduce) {
-      .fade, .rise, .pop, .cell, .pulse, .shine {
+      .fade, .rise, .pop, .cell, .pulse, .shine, .build {
         animation: none !important;
         opacity: 1 !important;
         transform: none !important;
@@ -53,28 +55,7 @@
   
   ]]></style>
   <g clip-path="url(#cardClip)">
-    <rect x="0" y="0" width="418" height="200" fill="#f6f8fa" /><rect x="0" y="0" width="418" height="1" fill="#d0d7de" /><rect x="0" y="199" width="418" height="1" fill="#d0d7de" /><rect x="0" y="0" width="1" height="200" fill="#d0d7de" /><rect x="417" y="0" width="1" height="200" fill="#d0d7de" /><rect x="8" y="8" width="3" height="3" fill="#cf222e" /><rect x="407" y="8" width="3" height="3" fill="#cf222e" /><rect x="8" y="189" width="3" height="3" fill="#cf222e" /><rect x="407" y="189" width="3" height="3" fill="#cf222e" />
-    <g class="rise" style="animation-delay:120ms"><rect x="24" y="28" width="11" height="11" fill="#cf222e" /><text x="43" y="38" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#1f2328" text-anchor="start" >GRAMPH</text></g><text x="24" y="60" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="11" font-weight="400" fill="#656d76" text-anchor="start" >gramph.ir</text><g class="rise" style="animation-delay:180ms"><text x="24" y="82" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#424a53" text-anchor="start" >A music streaming and discovery platform focused on</text></g><g class="rise" style="animation-delay:230ms"><text x="24" y="99" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#424a53" text-anchor="start" >creating a clean and enjoyable music experience.</text></g><g class="pop" style="animation-delay:280ms">
-        <rect x="24" y="156" width="51" height="22" fill="#ffebe9" />
-        <rect x="24" y="156" width="51" height="1" fill="#d0d7de" />
-        <rect x="24" y="177" width="51" height="1" fill="#d0d7de" />
-        <rect x="24" y="156" width="1" height="22" fill="#d0d7de" />
-        <rect x="74" y="156" width="1" height="22" fill="#d0d7de" />
-        <text x="32" y="171" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="10" font-weight="600" fill="#cf222e" text-anchor="start" >Music</text>
-      </g><g class="pop" style="animation-delay:340ms">
-        <rect x="78" y="156" width="79" height="22" fill="#ffebe9" />
-        <rect x="78" y="156" width="79" height="1" fill="#d0d7de" />
-        <rect x="78" y="177" width="79" height="1" fill="#d0d7de" />
-        <rect x="78" y="156" width="1" height="22" fill="#d0d7de" />
-        <rect x="156" y="156" width="1" height="22" fill="#d0d7de" />
-        <text x="86" y="171" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="10" font-weight="600" fill="#cf222e" text-anchor="start" >Streaming</text>
-      </g><g class="pop" style="animation-delay:400ms">
-        <rect x="160" y="156" width="51" height="22" fill="#ffebe9" />
-        <rect x="160" y="156" width="51" height="1" fill="#d0d7de" />
-        <rect x="160" y="177" width="51" height="1" fill="#d0d7de" />
-        <rect x="160" y="156" width="1" height="22" fill="#d0d7de" />
-        <rect x="210" y="156" width="1" height="22" fill="#d0d7de" />
-        <text x="168" y="171" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="10" font-weight="600" fill="#cf222e" text-anchor="start" >UI/UX</text>
-      </g><g class="fade" style="animation-delay:420ms"><text x="394" y="38" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="11" font-weight="700" fill="#cf222e" text-anchor="end" >VISIT ↗</text></g>
+    <rect x="0.5" y="0.5" width="417" height="199" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+    <g class="rise" style="animation-delay:140ms"><rect x="24" y="28" width="11" height="11" fill="#cf222e" rx="2.5"/><text x="43" y="38" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#1f2328" text-anchor="start" >GRAMPH</text><text x="24" y="60" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="11" font-weight="400" fill="#656d76" text-anchor="start" >gramph.ir</text></g><g class="rise" style="animation-delay:260ms"><text x="24" y="82" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#424a53" text-anchor="start" >A music streaming and discovery platform focused on</text><text x="24" y="99" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#424a53" text-anchor="start" >creating a clean and enjoyable music experience.</text></g><g class="pop" style="animation-delay:380ms"><rect x="24.5" y="156.5" width="52" height="21" rx="6" fill="#ffebe9" stroke="#ffebe9"/><text x="50.5" y="171" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="10" font-weight="600" fill="#cf222e" text-anchor="middle" >Music</text></g><g class="pop" style="animation-delay:460ms"><rect x="83.5" y="156.5" width="80" height="21" rx="6" fill="#ffebe9" stroke="#ffebe9"/><text x="123.5" y="171" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="10" font-weight="600" fill="#cf222e" text-anchor="middle" >Streaming</text></g><g class="pop" style="animation-delay:540ms"><rect x="170.5" y="156.5" width="52" height="21" rx="6" fill="#ffebe9" stroke="#ffebe9"/><text x="196.5" y="171" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="10" font-weight="600" fill="#cf222e" text-anchor="middle" >UI/UX</text></g><text x="394" y="38" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="11" font-weight="700" fill="#cf222e" text-anchor="end" >VISIT ↗</text>
   </g>
 </svg>

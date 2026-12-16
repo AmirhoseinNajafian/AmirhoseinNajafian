@@ -4,16 +4,18 @@
   <desc id="desc">Instagram, GitHub, LinkedIn, Email</desc>
   <defs>
     <clipPath id="cardClip">
-      <rect width="850" height="124" rx="2" ry="2"/>
+      <rect width="850" height="124" rx="12" ry="12"/>
     </clipPath>
   </defs>
   <style><![CDATA[
 
     /* backwards: hold the first frame during the delay so nothing flashes before building. */
-    .fade { opacity: 1; animation: fadeIn 0.55s ease backwards; }
-    .rise { opacity: 1; transform: translateY(0); animation: riseIn 0.6s cubic-bezier(0.22,1,0.36,1) backwards; }
-    .pop { opacity: 1; transform: scale(1); animation: popIn 0.45s cubic-bezier(0.22,1,0.36,1) backwards; }
+    .fade { opacity: 1; animation: fadeIn 0.8s ease backwards; }
+    .rise { opacity: 1; transform: translateY(0); animation: riseIn 0.8s cubic-bezier(0.22,1,0.36,1) backwards; }
+    .pop { transform-box: fill-box; transform-origin: center; opacity: 1; transform: scale(1); animation: popIn 0.7s cubic-bezier(0.22,1,0.36,1) backwards; }
     .cell { transform-box: fill-box; transform-origin: center; opacity: 1; transform: scale(1); animation: cellIn 0.35s cubic-bezier(0.22,1,0.36,1) backwards; }
+    .build { animation: fadeIn 0.8s ease backwards, glint 8s ease-in-out infinite; }
+    @keyframes glint { 0%, 8%, 100% { opacity: 1; } 4% { opacity: 0.55; } }
     .pulse { animation: softPulse 2.8s ease-in-out infinite; }
     .shine {
       animation: shineSweep 4.5s ease-in-out infinite;
@@ -27,7 +29,7 @@
       to { opacity: 1; transform: translateY(0); }
     }
     @keyframes popIn {
-      from { opacity: 0; transform: scale(0.6); }
+      from { opacity: 0; transform: scale(0.9); }
       to { opacity: 1; transform: scale(1); }
     }
     @keyframes cellIn {
@@ -44,7 +46,7 @@
       90% { opacity: 0; }
     }
     @media (prefers-reduced-motion: reduce) {
-      .fade, .rise, .pop, .cell, .pulse, .shine {
+      .fade, .rise, .pop, .cell, .pulse, .shine, .build {
         animation: none !important;
         opacity: 1 !important;
         transform: none !important;
@@ -53,7 +55,7 @@
   
   ]]></style>
   <g clip-path="url(#cardClip)">
-    <rect x="0" y="0" width="850" height="124" fill="#f6f8fa" /><rect x="0" y="0" width="850" height="1" fill="#d0d7de" /><rect x="0" y="123" width="850" height="1" fill="#d0d7de" /><rect x="0" y="0" width="1" height="124" fill="#d0d7de" /><rect x="849" y="0" width="1" height="124" fill="#d0d7de" /><rect x="8" y="8" width="3" height="3" fill="#cf222e" /><rect x="839" y="8" width="3" height="3" fill="#cf222e" /><rect x="8" y="113" width="3" height="3" fill="#cf222e" /><rect x="839" y="113" width="3" height="3" fill="#cf222e" />
+    <rect x="0.5" y="0.5" width="849" height="123" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
     <text x="24" y="38" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#1f2328" text-anchor="start" class="fade" >LINKS</text><text x="826" y="38" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="11" font-weight="400" fill="#8c959f" text-anchor="end" class="fade" >connect</text><g class="pop" style="animation-delay:100ms">
         <rect x="24" y="56" width="198" height="44" fill="#ffffff" />
         <rect x="24" y="56" width="198" height="1" fill="#d0d7de" />

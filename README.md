@@ -7,10 +7,6 @@
 
 <br/><br/>
 
-<p><a href="https://www.instagram.com/awmiromm/">Instagram</a> &nbsp; <a href="https://github.com/AmirhoseinNajafian">GitHub</a> &nbsp; <a href="https://www.linkedin.com/in/amirhosein-najafian-289345451/">LinkedIn</a> &nbsp; <a href="mailto:awmirhoseinnajafian@gmail.com">Email</a></p>
-
-<br/><br/>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/about.svg" />
   <img src="./cards/light/about.svg" width="100%" alt="About me: I am a student developer interested in software development and technology. I build independent digital products and web platforms, and enjoy turning ideas into practical products. My work includes backend development, web development, product design and user experience. I am continuously learning and improving my development skills." />
@@ -55,51 +51,16 @@
   <img src="./cards/light/projects-heading.svg" width="100%" alt="Projects" />
 </picture>
 
-<a href="https://awmir.ir">
-  <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/project-awmir.svg" />
-  <img src="./cards/light/project-awmir.svg" width="49%" alt="AWMIR.IR: A personal music and content platform built around music, identity, content, and a custom backend-driven administration system." />
-</picture>
-</a>
-<a href="https://gramph.ir">
-  <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/project-gramph.svg" />
-  <img src="./cards/light/project-gramph.svg" width="49%" alt="GRAMPH: A music streaming and discovery platform focused on creating a clean and enjoyable music experience." />
-</picture>
-</a>
-<a href="https://factormee.ir">
-  <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/project-factormee.svg" />
-  <img src="./cards/light/project-factormee.svg" width="49%" alt="Factormee: A Persian invoicing and productivity platform designed to make creating and managing invoices easier." />
-</picture>
-</a>
+<a href="https://awmir.ir"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/project-awmir.svg" /><img src="./cards/light/project-awmir.svg" width="49%" alt="AWMIR.IR: A personal music and content platform built around music, identity, content, and a custom backend-driven administration system." /></picture></a>
+<a href="https://gramph.ir"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/project-gramph.svg" /><img src="./cards/light/project-gramph.svg" width="49%" alt="GRAMPH: A music streaming and discovery platform focused on creating a clean and enjoyable music experience." /></picture></a>
+<a href="https://factormee.ir"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/project-factormee.svg" /><img src="./cards/light/project-factormee.svg" width="100%" alt="Factormee: A Persian invoicing and productivity platform designed to make creating and managing invoices easier." /></picture></a>
 
 <br/><br/>
 
-<a href="https://www.instagram.com/awmiromm/">
-  <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/social-instagram.svg" />
-  <img src="./cards/light/social-instagram.svg" width="23%" alt="Instagram" />
-</picture>
-</a>
-<a href="https://github.com/AmirhoseinNajafian">
-  <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/social-github.svg" />
-  <img src="./cards/light/social-github.svg" width="23%" alt="GitHub" />
-</picture>
-</a>
-<a href="https://www.linkedin.com/in/amirhosein-najafian-289345451/">
-  <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/social-linkedin.svg" />
-  <img src="./cards/light/social-linkedin.svg" width="23%" alt="LinkedIn" />
-</picture>
-</a>
-<a href="mailto:awmirhoseinnajafian@gmail.com">
-  <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/social-email.svg" />
-  <img src="./cards/light/social-email.svg" width="23%" alt="Email" />
-</picture>
-</a>
+<a href="https://www.instagram.com/awmiromm/"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/social-instagram.svg" /><img src="./cards/light/social-instagram.svg" width="23%" alt="Instagram" /></picture></a>
+<a href="https://github.com/AmirhoseinNajafian"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/social-github.svg" /><img src="./cards/light/social-github.svg" width="23%" alt="GitHub" /></picture></a>
+<a href="https://www.linkedin.com/in/amirhosein-najafian-289345451/"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/social-linkedin.svg" /><img src="./cards/light/social-linkedin.svg" width="23%" alt="LinkedIn" /></picture></a>
+<a href="mailto:awmirhoseinnajafian@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/social-email.svg" /><img src="./cards/light/social-email.svg" width="23%" alt="Email" /></picture></a>
 
 <br/><br/>
 

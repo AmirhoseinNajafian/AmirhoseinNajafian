@@ -25,8 +25,8 @@ function toWeeks(days) {
 
 export function renderContrib(calendar, palette, profile) {
   const weeks = toWeeks(calendar.contributions || []);
-  const gridX = PAD;
-  const gridY = PAD + 40;
+  const gridX = (WIDTH - (weeks.length * (CELL + GAP) - GAP)) / 2;
+  const gridY = PAD + 46;
   const step = CELL + GAP;
 
   const cells = [];
@@ -36,18 +36,32 @@ export function renderContrib(calendar, palette, profile) {
       const x = gridX + wi * step;
       const y = gridY + di * step;
       if (!day) {
-        cells.push(square(x, y, CELL, palette.grid));
+        cells.push(square(x, y, CELL, palette.grid, 'rx="2.5"'));
         return;
       }
       const level = Math.max(0, Math.min(4, day.level ?? 0));
       const fill = level ? palette.levels[level] : palette.grid;
-      const delay = 40 + (wi + di) * 8;
+      const delay = 40 + (wi + di) * 14;
       cells.push(
-        `<g class="cell" ${delayStyle(delay)}>${square(x, y, CELL, fill)}</g>`
+        `<g class="cell" ${delayStyle(delay)}>${square(x, y, CELL, fill, 'rx="2.5"')}</g>`
       );
       idx++;
     });
   });
+
+  let lastMonth = "";
+  let lastX = -100;
+  const months = weeks.map((week, wi) => {
+    const first = week.find(Boolean);
+    const key = first?.date.slice(0, 7);
+    if (!key || key === lastMonth) return "";
+    lastMonth = key;
+    const x = gridX + wi * step;
+    if (x - lastX < 30 || wi > weeks.length - 3) return "";
+    lastX = x;
+    const name = new Date(`${key}-15T12:00:00Z`).toLocaleString("en-US", { month: "short", timeZone: "UTC" });
+    return text(name, x, gridY - 8, { size: 10, fill: palette.faint, family: MONO });
+  }).join("");
 
   const gridW = weeks.length * step - GAP;
   const gridH = 7 * step - GAP;
@@ -91,6 +105,7 @@ export function renderContrib(calendar, palette, profile) {
       family: MONO,
       cls: "fade",
     }),
+    months,
     cells.join(""),
     text("Less", WIDTH - PAD - 5 * (CELL + 2) - 70, legendY, {
       size: 10,

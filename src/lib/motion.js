@@ -7,10 +7,12 @@
 export function baseMotionCss(delayBase = 0) {
   return `
     /* backwards: hold the first frame during the delay so nothing flashes before building. */
-    .fade { opacity: 1; animation: fadeIn 0.55s ease backwards; }
-    .rise { opacity: 1; transform: translateY(0); animation: riseIn 0.6s cubic-bezier(0.22,1,0.36,1) backwards; }
-    .pop { opacity: 1; transform: scale(1); animation: popIn 0.45s cubic-bezier(0.22,1,0.36,1) backwards; }
+    .fade { opacity: 1; animation: fadeIn 0.8s ease backwards; }
+    .rise { opacity: 1; transform: translateY(0); animation: riseIn 0.8s cubic-bezier(0.22,1,0.36,1) backwards; }
+    .pop { transform-box: fill-box; transform-origin: center; opacity: 1; transform: scale(1); animation: popIn 0.7s cubic-bezier(0.22,1,0.36,1) backwards; }
     .cell { transform-box: fill-box; transform-origin: center; opacity: 1; transform: scale(1); animation: cellIn 0.35s cubic-bezier(0.22,1,0.36,1) backwards; }
+    .build { animation: fadeIn 0.8s ease backwards, glint 8s ease-in-out infinite; }
+    @keyframes glint { 0%, 8%, 100% { opacity: 1; } 4% { opacity: 0.55; } }
     .pulse { animation: softPulse 2.8s ease-in-out infinite; }
     .shine {
       animation: shineSweep 4.5s ease-in-out infinite;
@@ -24,7 +26,7 @@ export function baseMotionCss(delayBase = 0) {
       to { opacity: 1; transform: translateY(0); }
     }
     @keyframes popIn {
-      from { opacity: 0; transform: scale(0.6); }
+      from { opacity: 0; transform: scale(0.9); }
       to { opacity: 1; transform: scale(1); }
     }
     @keyframes cellIn {
@@ -41,7 +43,7 @@ export function baseMotionCss(delayBase = 0) {
       90% { opacity: 0; }
     }
     @media (prefers-reduced-motion: reduce) {
-      .fade, .rise, .pop, .cell, .pulse, .shine {
+      .fade, .rise, .pop, .cell, .pulse, .shine, .build {
         animation: none !important;
         opacity: 1 !important;
         transform: none !important;

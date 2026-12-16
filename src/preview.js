@@ -1,6 +1,6 @@
 import { createServer } from "node:http";
 import { readFile, writeFile, mkdir } from "node:fs/promises";
-import { join, dirname, extname } from "node:path";
+import { join, dirname, extname, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 import { profile } from "./config.js";
 
@@ -48,10 +48,7 @@ function assembled(mode) {
         <figure data-mode="${mode}">${img(mode, "project-awmir", "AWMIR.IR")}</figure>
         <figure data-mode="${mode}">${img(mode, "project-gramph", "GRAMPH")}</figure>
       </div>
-      <div class="pair">
-        <figure data-mode="${mode}">${img(mode, "project-factormee", "Factormee")}</figure>
-        <figure data-mode="${mode}"></figure>
-      </div>
+      ${img(mode, "project-factormee", "Factormee")}
       <div class="socials">
         ${img(mode, "social-instagram", "Instagram")}
         ${img(mode, "social-github", "GitHub")}
@@ -221,7 +218,7 @@ async function main() {
       let urlPath = decodeURIComponent((req.url || "/").split("?")[0]);
       if (urlPath === "/") urlPath = "/preview/index.html";
       const filePath = join(ROOT, urlPath.replace(/^\//, ""));
-      if (!filePath.startsWith(ROOT)) {
+      if (!filePath.startsWith(ROOT + sep)) {
         res.writeHead(403);
         res.end("Forbidden");
         return;

@@ -1,5 +1,5 @@
 import { HALF, PAD, CELL, MONO } from "../theme.js";
-import { svgDoc, text, square, rect } from "../lib/svg.js";
+import { svgDoc, text, square, panel } from "../lib/svg.js";
 import { baseMotionCss, delayStyle } from "../lib/motion.js";
 
 const H = 168;
@@ -19,9 +19,8 @@ export function renderStats(profile, calendar, palette) {
       const x = PAD + col * (colW + 8);
       const y = 48 + row * 54;
       return `<g class="pop" ${delayStyle(80 + i * 70)}>
-        ${rect(x, y, colW, 48, palette.bg)}
-        ${rect(x, y, 3, 48, palette.accent)}
-        ${square(x + 10, y + 10, CELL, palette.levels[1 + (i % 4)])}
+        ${panel(x, y, colW, 48, palette.bg, palette.border)}
+        ${square(x + 10, y + 10, CELL, palette.levels[1 + (i % 4)], 'rx="2.5"')}
         ${text(item.value, x + 28, y + 22, { size: 16, weight: 700, fill: palette.ink, family: MONO })}
         ${text(item.label, x + 28, y + 38, { size: 11, fill: palette.muted })}
       </g>`;

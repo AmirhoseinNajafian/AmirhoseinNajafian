@@ -25,23 +25,32 @@ const GLYPHS = {
   R: ["11110", "10001", "10001", "11110", "10100", "10010", "10001"],
 };
 
-/** Background squares are static; the face builds up along diagonals. */
+/**
+ * Empty squares are one pattern fill. The face is one path per tone per diagonal
+ * (a stroked square with round joins reads as a rounded square), which keeps the file small.
+ */
 function portrait(palette) {
   const tones = TONES[palette.mode];
-  const still = [];
+  const side = PITCH * 40;
   const diagonals = [];
   grid.forEach((row, r) =>
     row.forEach((v, c) => {
-      const x = PAD + c * PITCH;
-      const y = PAD + r * PITCH;
-      still.push(square(x, y, CELL_PX, tones[0], 'rx="1.6"'));
-      if (v) (diagonals[r + c] ||= []).push(square(x, y, CELL_PX, tones[v], 'rx="1.6"'));
+      if (!v) return;
+      const byTone = (diagonals[r + c] ||= {});
+      byTone[v] = (byTone[v] || "") + `M${PAD + c * PITCH + 0.8} ${PAD + r * PITCH + 0.8}h6v6h-6z`;
     })
   );
+  const empty = `<defs><pattern id="empty" x="${PAD}" y="${PAD}" width="${PITCH}" height="${PITCH}" patternUnits="userSpaceOnUse">${square(0, 0, CELL_PX, tones[0], 'rx="1.6"')}</pattern></defs>${square(PAD, PAD, side, "url(#empty)")}`;
   const built = diagonals
-    .map((cells, d) => (cells ? `<g class="fade" ${delayStyle(150 + d * 22)}>${cells.join("")}</g>` : ""))
+    .map((byTone, d) => {
+      if (!byTone) return "";
+      const paths = Object.entries(byTone)
+        .map(([v, path]) => `<path d="${path}" fill="${tones[v]}" stroke="${tones[v]}" stroke-width="1.6" stroke-linejoin="round"/>`)
+        .join("");
+      return `<g class="build" style="animation-delay:${150 + d * 22}ms,${2600 + d * 22}ms">${paths}</g>`;
+    })
     .join("");
-  return still.join("") + built;
+  return empty + built;
 }
 
 function wordmark(word, x0, y0, palette) {

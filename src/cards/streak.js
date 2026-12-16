@@ -1,8 +1,8 @@
 import { WIDTH, PAD, CELL, MONO } from "../theme.js";
-import { svgDoc, text, square } from "../lib/svg.js";
+import { svgDoc, text, square, panel } from "../lib/svg.js";
 import { baseMotionCss, delayStyle } from "../lib/motion.js";
 
-const H = 132;
+const H = 140;
 
 /** Streaks from the fetched calendar only. Days after `today` are ignored. */
 export function summarizeStreak(calendar, today = new Date().toISOString().slice(0, 10)) {
@@ -23,8 +23,11 @@ export function summarizeStreak(calendar, today = new Date().toISOString().slice
     }
   }
 
+  const yesterday = new Date(Date.parse(today) - 864e5).toISOString().slice(0, 10);
+  const fresh = days.length > 0 && days[days.length - 1].date >= yesterday;
+
   let current = 0;
-  for (let i = days.length - 1; i >= 0; i--) {
+  if (fresh) for (let i = days.length - 1; i >= 0; i--) {
     if (days[i].count > 0) current += 1;
     else if (days[i].date === today) continue;
     else break;
@@ -54,9 +57,10 @@ export function renderStreak(profile, calendar, palette) {
     .map((item, i) => {
       const x = PAD + i * (col + gap);
       return `<g class="pop" ${delayStyle(80 + i * 80)}>
-        ${square(x, 52, CELL, palette.levels[Math.min(4, 1 + i)])}
-        ${text(item.value, x, 92, { size: 22, weight: 700, fill: palette.ink, family: MONO })}
-        ${text(item.label, x, 110, { size: 12, fill: palette.muted })}
+        ${panel(x, 46, col, 70, palette.bg, palette.border, 10)}
+        ${square(x + col - 24, 58, CELL, palette.levels[Math.min(4, 1 + i)], 'rx="2.5"')}
+        ${text(item.value, x + 14, 80, { size: 22, weight: 700, fill: palette.ink, family: MONO })}
+        ${text(item.label, x + 14, 102, { size: 12, fill: palette.muted })}
       </g>`;
     })
     .join("");
@@ -83,7 +87,7 @@ export function renderStreak(profile, calendar, palette) {
     width: WIDTH,
     height: H,
     title: `${profile.name} contribution streak`,
-    desc: `Current streak ${s.current} day. Longest streak ${s.best} day. ${s.active} active days. ${s.total} contributions. Last contribution ${s.lastDate}.`,
+    desc: `Current streak: ${s.current} days. Longest streak: ${s.best} days. ${s.active} active days. ${s.total} contributions. Last contribution ${s.lastDate}.`,
     css: baseMotionCss(),
     body,
     palette,

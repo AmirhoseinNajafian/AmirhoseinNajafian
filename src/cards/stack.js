@@ -1,5 +1,5 @@
 import { WIDTH, PAD, MONO } from "../theme.js";
-import { svgDoc, text, square, pixelBorder, rect } from "../lib/svg.js";
+import { svgDoc, text, square, panel } from "../lib/svg.js";
 import { baseMotionCss, delayStyle } from "../lib/motion.js";
 import { icon } from "../lib/icons.js";
 
@@ -19,9 +19,8 @@ export function renderStack(profile, palette) {
     const x = (WIDTH - rowWidth) / 2 + (i % COLS) * (SIZE + GAP_T);
     const y = top + r * (SIZE + GAP_T);
     return `<g class="pop" ${delayStyle(100 + i * 60)}>${[
-      rect(x, y, SIZE, SIZE, palette.bg),
-      pixelBorder(x, y, SIZE, SIZE, palette.border),
-      square(x + 8, y + 8, 6, palette.levels[2 + (i % 3)]),
+      panel(x, y, SIZE, SIZE, palette.bg, palette.border, 10),
+      square(x + 10, y + 10, 6, palette.levels[2 + (i % 3)], 'rx="1.5"'),
       icon(name, x + (SIZE - 46) / 2, y + 27, 46, palette),
       text(name, x + SIZE / 2, y + 102, { size: 13, weight: 600, fill: palette.ink, anchor: "middle" }),
     ].join("")}</g>`;

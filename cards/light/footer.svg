@@ -4,16 +4,18 @@
   <desc id="desc">AWMIR, Student Developer &amp; Independent Digital Product Builder, Iran.</desc>
   <defs>
     <clipPath id="cardClip">
-      <rect width="850" height="96" rx="2" ry="2"/>
+      <rect width="850" height="96" rx="12" ry="12"/>
     </clipPath>
   </defs>
   <style><![CDATA[
 
     /* backwards: hold the first frame during the delay so nothing flashes before building. */
-    .fade { opacity: 1; animation: fadeIn 0.55s ease backwards; }
-    .rise { opacity: 1; transform: translateY(0); animation: riseIn 0.6s cubic-bezier(0.22,1,0.36,1) backwards; }
-    .pop { opacity: 1; transform: scale(1); animation: popIn 0.45s cubic-bezier(0.22,1,0.36,1) backwards; }
+    .fade { opacity: 1; animation: fadeIn 0.8s ease backwards; }
+    .rise { opacity: 1; transform: translateY(0); animation: riseIn 0.8s cubic-bezier(0.22,1,0.36,1) backwards; }
+    .pop { transform-box: fill-box; transform-origin: center; opacity: 1; transform: scale(1); animation: popIn 0.7s cubic-bezier(0.22,1,0.36,1) backwards; }
     .cell { transform-box: fill-box; transform-origin: center; opacity: 1; transform: scale(1); animation: cellIn 0.35s cubic-bezier(0.22,1,0.36,1) backwards; }
+    .build { animation: fadeIn 0.8s ease backwards, glint 8s ease-in-out infinite; }
+    @keyframes glint { 0%, 8%, 100% { opacity: 1; } 4% { opacity: 0.55; } }
     .pulse { animation: softPulse 2.8s ease-in-out infinite; }
     .shine {
       animation: shineSweep 4.5s ease-in-out infinite;
@@ -27,7 +29,7 @@
       to { opacity: 1; transform: translateY(0); }
     }
     @keyframes popIn {
-      from { opacity: 0; transform: scale(0.6); }
+      from { opacity: 0; transform: scale(0.9); }
       to { opacity: 1; transform: scale(1); }
     }
     @keyframes cellIn {
@@ -44,7 +46,7 @@
       90% { opacity: 0; }
     }
     @media (prefers-reduced-motion: reduce) {
-      .fade, .rise, .pop, .cell, .pulse, .shine {
+      .fade, .rise, .pop, .cell, .pulse, .shine, .build {
         animation: none !important;
         opacity: 1 !important;
         transform: none !important;
@@ -53,7 +55,7 @@
   
   ]]></style>
   <g clip-path="url(#cardClip)">
-    <rect x="0" y="0" width="850" height="96" fill="#f6f8fa" /><rect x="0" y="0" width="850" height="1" fill="#d0d7de" /><rect x="0" y="95" width="850" height="1" fill="#d0d7de" /><rect x="0" y="0" width="1" height="96" fill="#d0d7de" /><rect x="849" y="0" width="1" height="96" fill="#d0d7de" /><rect x="8" y="8" width="3" height="3" fill="#cf222e" /><rect x="839" y="8" width="3" height="3" fill="#cf222e" /><rect x="8" y="85" width="3" height="3" fill="#cf222e" /><rect x="839" y="85" width="3" height="3" fill="#cf222e" />
+    <rect x="0.5" y="0.5" width="849" height="95" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
     <g class="pulse" style="animation-delay:0ms"><rect x="24" y="22" width="11" height="11" fill="#e5534b" /></g><g class="pulse" style="animation-delay:-110ms"><rect x="38" y="22" width="11" height="11" fill="#e5534b" /></g><g class="pulse" style="animation-delay:-220ms"><rect x="52" y="22" width="11" height="11" fill="#e5534b" /></g><g class="pulse" style="animation-delay:-330ms"><rect x="66" y="22" width="11" height="11" fill="#cf222e" /></g><g class="pulse" style="animation-delay:-440ms"><rect x="80" y="22" width="11" height="11" fill="#cf222e" /></g><g class="pulse" style="animation-delay:-550ms"><rect x="94" y="22" width="11" height="11" fill="#cf222e" /></g><g class="pulse" style="animation-delay:-660ms"><rect x="108" y="22" width="11" height="11" fill="#cf222e" /></g><g class="pulse" style="animation-delay:-770ms"><rect x="122" y="22" width="11" height="11" fill="#cf222e" /></g><g class="pulse" style="animation-delay:-880ms"><rect x="136" y="22" width="11" height="11" fill="#e5534b" /></g><g class="pulse" style="animation-delay:-990ms"><rect x="150" y="22" width="11" height="11" fill="#e5534b" /></g><g class="pulse" style="animation-delay:-1100ms"><rect x="164" y="22" width="11" height="11" fill="#ff8b82" /></g><g class="pulse" style="animation-delay:-1210ms"><rect x="178" y="22" width="11" height="11" fill="#ff8b82" /></g><g class="pulse" style="animation-delay:-1320ms"><rect x="192" y="22" width="11" height="11" fill="#ffcece" /></g><g class="pulse" style="animation-delay:-1430ms"><rect x="206" y="22" width="11" height="11" fill="#ffcece" /></g><g class="pulse" style="animation-delay:-1540ms"><rect x="220" y="22" width="11" height="11" fill="#ffcece" /></g><g class="pulse" style="animation-delay:-1650ms"><rect x="234" y="22" width="11" height="11" fill="#ffcece" /></g><g class="pulse" style="animation-delay:-1760ms"><rect x="248" y="22" width="11" height="11" fill="#ffcece" /></g><g class="pulse" style="animation-delay:-1870ms"><rect x="262" y="22" width="11" height="11" fill="#ff8b82" /></g><g class="pulse" style="animation-delay:-1980ms"><rect x="276" y="22" width="11" height="11" fill="#ff8b82" /></g><g class="pulse" style="animation-delay:-2090ms"><rect x="290" y="22" width="11" height="11" fill="#e5534b" /></g><g class="pulse" style="animation-delay:-2200ms"><rect x="304" y="22" width="11" height="11" fill="#e5534b" /></g><g class="pulse" style="animation-delay:-2310ms"><rect x="318" y="22" width="11" height="11" fill="#e5534b" /></g><g class="pulse" style="animation-delay:-2420ms"><rect x="332" y="22" width="11" height="11" fill="#cf222e" /></g><g class="pulse" style="animation-delay:-2530ms"><rect x="346" y="22" width="11" height="11" fill="#cf222e" /></g><g class="pulse" style="animation-delay:-2640ms"><rect x="360" y="22" width="11" height="11" fill="#cf222e" /></g><g class="pulse" style="animation-delay:-2750ms"><rect x="374" y="22" width="11" height="11" fill="#cf222e" /></g><g class="pulse" style="animation-delay:-2860ms"><rect x="388" y="22" width="11" height="11" fill="#cf222e" /></g><g class="pulse" style="animation-delay:-2970ms"><rect x="402" y="22" width="11" height="11" fill="#e5534b" /></g><g class="pulse" style="animation-delay:-3080ms"><rect x="416" y="22" width="11" height="11" fill="#e5534b" /></g><g class="pulse" style="animation-delay:-3190ms"><rect x="430" y="22" width="11" height="11" fill="#ff8b82" /></g><g class="pulse" style="animation-delay:-3300ms"><rect x="444" y="22" width="11" height="11" fill="#ff8b82" /></g><g class="pulse" style="animation-delay:-3410ms"><rect x="458" y="22" width="11" height="11" fill="#ffcece" /></g><g class="pulse" style="animation-delay:-3520ms"><rect x="472" y="22" width="11" height="11" fill="#ffcece" /></g><g class="pulse" style="animation-delay:-3630ms"><rect x="486" y="22" width="11" height="11" fill="#ffcece" /></g><g class="pulse" style="animation-delay:-3740ms"><rect x="500" y="22" width="11" height="11" fill="#ffcece" /></g><g class="pulse" style="animation-delay:-3850ms"><rect x="514" y="22" width="11" height="11" fill="#ffcece" /></g><g class="pulse" style="animation-delay:-3960ms"><rect x="528" y="22" width="11" height="11" fill="#ff8b82" /></g><g class="pulse" style="animation-delay:-4070ms"><rect x="542" y="22" width="11" height="11" fill="#ff8b82" /></g><g class="pulse" style="animation-delay:-4180ms"><rect x="556" y="22" width="11" height="11" fill="#e5534b" /></g><g class="pulse" style="animation-delay:-4290ms"><rect x="570" y="22" width="11" height="11" fill="#e5534b" /></g><g class="pulse" style="animation-delay:-4400ms"><rect x="584" y="22" width="11" height="11" fill="#cf222e" /></g><g class="pulse" style="animation-delay:-4510ms"><rect x="598" y="22" width="11" height="11" fill="#cf222e" /></g><g class="pulse" style="animation-delay:-4620ms"><rect x="612" y="22" width="11" height="11" fill="#cf222e" /></g><g class="pulse" style="animation-delay:-4730ms"><rect x="626" y="22" width="11" height="11" fill="#cf222e" /></g><g class="pulse" style="animation-delay:-4840ms"><rect x="640" y="22" width="11" height="11" fill="#cf222e" /></g><g class="pulse" style="animation-delay:-4950ms"><rect x="654" y="22" width="11" height="11" fill="#e5534b" /></g><g class="pulse" style="animation-delay:-5060ms"><rect x="668" y="22" width="11" height="11" fill="#e5534b" /></g><g class="pulse" style="animation-delay:-5170ms"><rect x="682" y="22" width="11" height="11" fill="#e5534b" /></g><g class="pulse" style="animation-delay:-5280ms"><rect x="696" y="22" width="11" height="11" fill="#ff8b82" /></g><g class="pulse" style="animation-delay:-5390ms"><rect x="710" y="22" width="11" height="11" fill="#ff8b82" /></g><g class="pulse" style="animation-delay:-5500ms"><rect x="724" y="22" width="11" height="11" fill="#ffcece" /></g><g class="pulse" style="animation-delay:-5610ms"><rect x="738" y="22" width="11" height="11" fill="#ffcece" /></g><g class="pulse" style="animation-delay:-5720ms"><rect x="752" y="22" width="11" height="11" fill="#ffcece" /></g><g class="pulse" style="animation-delay:-5830ms"><rect x="766" y="22" width="11" height="11" fill="#ffcece" /></g><g class="pulse" style="animation-delay:-5940ms"><rect x="780" y="22" width="11" height="11" fill="#ffcece" /></g><g class="pulse" style="animation-delay:-6050ms"><rect x="794" y="22" width="11" height="11" fill="#ff8b82" /></g><g class="pulse" style="animation-delay:-6160ms"><rect x="808" y="22" width="11" height="11" fill="#ff8b82" /></g><text x="24" y="62" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="14" font-weight="700" fill="#1f2328" text-anchor="start" >AWMIR</text><text x="24" y="80" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#656d76" text-anchor="start" >Student Developer &amp; Independent Digital Product Builder  ·  Iran</text>
   </g>
 </svg>

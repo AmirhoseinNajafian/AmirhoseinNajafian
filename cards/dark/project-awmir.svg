@@ -4,16 +4,18 @@
   <desc id="desc">AWMIR.IR. A personal music and content platform built around music, identity, content, and a custom backend-driven administration system.</desc>
   <defs>
     <clipPath id="cardClip">
-      <rect width="418" height="200" rx="2" ry="2"/>
+      <rect width="418" height="200" rx="12" ry="12"/>
     </clipPath>
   </defs>
   <style><![CDATA[
 
     /* backwards: hold the first frame during the delay so nothing flashes before building. */
-    .fade { opacity: 1; animation: fadeIn 0.55s ease backwards; }
-    .rise { opacity: 1; transform: translateY(0); animation: riseIn 0.6s cubic-bezier(0.22,1,0.36,1) backwards; }
-    .pop { opacity: 1; transform: scale(1); animation: popIn 0.45s cubic-bezier(0.22,1,0.36,1) backwards; }
+    .fade { opacity: 1; animation: fadeIn 0.8s ease backwards; }
+    .rise { opacity: 1; transform: translateY(0); animation: riseIn 0.8s cubic-bezier(0.22,1,0.36,1) backwards; }
+    .pop { transform-box: fill-box; transform-origin: center; opacity: 1; transform: scale(1); animation: popIn 0.7s cubic-bezier(0.22,1,0.36,1) backwards; }
     .cell { transform-box: fill-box; transform-origin: center; opacity: 1; transform: scale(1); animation: cellIn 0.35s cubic-bezier(0.22,1,0.36,1) backwards; }
+    .build { animation: fadeIn 0.8s ease backwards, glint 8s ease-in-out infinite; }
+    @keyframes glint { 0%, 8%, 100% { opacity: 1; } 4% { opacity: 0.55; } }
     .pulse { animation: softPulse 2.8s ease-in-out infinite; }
     .shine {
       animation: shineSweep 4.5s ease-in-out infinite;
@@ -27,7 +29,7 @@
       to { opacity: 1; transform: translateY(0); }
     }
     @keyframes popIn {
-      from { opacity: 0; transform: scale(0.6); }
+      from { opacity: 0; transform: scale(0.9); }
       to { opacity: 1; transform: scale(1); }
     }
     @keyframes cellIn {
@@ -44,7 +46,7 @@
       90% { opacity: 0; }
     }
     @media (prefers-reduced-motion: reduce) {
-      .fade, .rise, .pop, .cell, .pulse, .shine {
+      .fade, .rise, .pop, .cell, .pulse, .shine, .build {
         animation: none !important;
         opacity: 1 !important;
         transform: none !important;
@@ -53,28 +55,7 @@
   
   ]]></style>
   <g clip-path="url(#cardClip)">
-    <rect x="0" y="0" width="418" height="200" fill="#161b22" /><rect x="0" y="0" width="418" height="1" fill="#30363d" /><rect x="0" y="199" width="418" height="1" fill="#30363d" /><rect x="0" y="0" width="1" height="200" fill="#30363d" /><rect x="417" y="0" width="1" height="200" fill="#30363d" /><rect x="8" y="8" width="3" height="3" fill="#f85149" /><rect x="407" y="8" width="3" height="3" fill="#f85149" /><rect x="8" y="189" width="3" height="3" fill="#f85149" /><rect x="407" y="189" width="3" height="3" fill="#f85149" />
-    <g class="rise" style="animation-delay:80ms"><rect x="24" y="28" width="11" height="11" fill="#f85149" /><text x="43" y="38" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#e6edf3" text-anchor="start" >AWMIR.IR</text></g><text x="24" y="60" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="11" font-weight="400" fill="#8b949e" text-anchor="start" >awmir.ir</text><g class="rise" style="animation-delay:180ms"><text x="24" y="82" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#c9d1d9" text-anchor="start" >A personal music and content platform built around music,</text></g><g class="rise" style="animation-delay:230ms"><text x="24" y="99" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#c9d1d9" text-anchor="start" >identity, content, and a custom backend-driven</text></g><g class="rise" style="animation-delay:280ms"><text x="24" y="116" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#c9d1d9" text-anchor="start" >administration system.</text></g><g class="pop" style="animation-delay:280ms">
-        <rect x="24" y="156" width="135" height="22" fill="#3d1214" />
-        <rect x="24" y="156" width="135" height="1" fill="#30363d" />
-        <rect x="24" y="177" width="135" height="1" fill="#30363d" />
-        <rect x="24" y="156" width="1" height="22" fill="#30363d" />
-        <rect x="158" y="156" width="1" height="22" fill="#30363d" />
-        <text x="32" y="171" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="10" font-weight="600" fill="#f85149" text-anchor="start" >Personal Platform</text>
-      </g><g class="pop" style="animation-delay:340ms">
-        <rect x="162" y="156" width="51" height="22" fill="#3d1214" />
-        <rect x="162" y="156" width="51" height="1" fill="#30363d" />
-        <rect x="162" y="177" width="51" height="1" fill="#30363d" />
-        <rect x="162" y="156" width="1" height="22" fill="#30363d" />
-        <rect x="212" y="156" width="1" height="22" fill="#30363d" />
-        <text x="170" y="171" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="10" font-weight="600" fill="#f85149" text-anchor="start" >Music</text>
-      </g><g class="pop" style="animation-delay:400ms">
-        <rect x="216" y="156" width="65" height="22" fill="#3d1214" />
-        <rect x="216" y="156" width="65" height="1" fill="#30363d" />
-        <rect x="216" y="177" width="65" height="1" fill="#30363d" />
-        <rect x="216" y="156" width="1" height="22" fill="#30363d" />
-        <rect x="280" y="156" width="1" height="22" fill="#30363d" />
-        <text x="224" y="171" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="10" font-weight="600" fill="#f85149" text-anchor="start" >Backend</text>
-      </g><g class="fade" style="animation-delay:420ms"><text x="394" y="38" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="11" font-weight="700" fill="#f85149" text-anchor="end" >VISIT ↗</text></g>
+    <rect x="0.5" y="0.5" width="417" height="199" rx="12" fill="#161b22" stroke="#30363d"/>
+    <g class="rise" style="animation-delay:80ms"><rect x="24" y="28" width="11" height="11" fill="#f85149" rx="2.5"/><text x="43" y="38" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#e6edf3" text-anchor="start" >AWMIR.IR</text><text x="24" y="60" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="11" font-weight="400" fill="#8b949e" text-anchor="start" >awmir.ir</text></g><g class="rise" style="animation-delay:200ms"><text x="24" y="82" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#c9d1d9" text-anchor="start" >A personal music and content platform built around music,</text><text x="24" y="99" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#c9d1d9" text-anchor="start" >identity, content, and a custom backend-driven</text><text x="24" y="116" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#c9d1d9" text-anchor="start" >administration system.</text></g><g class="pop" style="animation-delay:380ms"><rect x="24.5" y="156.5" width="136" height="21" rx="6" fill="#3d1214" stroke="#3d1214"/><text x="92.5" y="171" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="10" font-weight="600" fill="#f85149" text-anchor="middle" >Personal Platform</text></g><g class="pop" style="animation-delay:460ms"><rect x="167.5" y="156.5" width="52" height="21" rx="6" fill="#3d1214" stroke="#3d1214"/><text x="193.5" y="171" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="10" font-weight="600" fill="#f85149" text-anchor="middle" >Music</text></g><g class="pop" style="animation-delay:540ms"><rect x="226.5" y="156.5" width="66" height="21" rx="6" fill="#3d1214" stroke="#3d1214"/><text x="259.5" y="171" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="10" font-weight="600" fill="#f85149" text-anchor="middle" >Backend</text></g><text x="394" y="38" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="11" font-weight="700" fill="#f85149" text-anchor="end" >VISIT ↗</text>
   </g>
 </svg>

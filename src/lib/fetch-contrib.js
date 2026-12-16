@@ -57,7 +57,7 @@ function normalize(raw, sample = false) {
   const sorted = contributions.filter((d) => d.date <= today).sort((a, b) =>
     a.date < b.date ? -1 : a.date > b.date ? 1 : 0
   );
-  const lastYear = sorted.slice(-53 * 7);
+  const lastYear = sorted.slice(-365);
   const total = lastYear.reduce((s, d) => s + (d.count || 0), 0);
   return {
     sample,
