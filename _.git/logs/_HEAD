@@ -1,0 +1,10 @@
+0000000000000000000000000000000000000000 dc09f7070893fe24cf27570f5629290381b81fc2 Awmir am <Awmiram@ASUS-ALIREZA.(none)> 1797363163 +0330	clone: from https://github.com/AmirhoseinNajafian/AmirhoseinNajafian.git
+dc09f7070893fe24cf27570f5629290381b81fc2 22a1a1944d8fb8468337394d56ad06af8fcf4bc6 Amirhosein Najafian <awmirhoseinnajafian@gmail.com> 1797365226 +0330	commit: Build animated GitHub profile
+22a1a1944d8fb8468337394d56ad06af8fcf4bc6 7d8c83c8b9c9378bb49f232cc74d403527baa031 Amirhosein Najafian <awmirhoseinnajafian@gmail.com> 1797367067 +0330	commit: Build animated GitHub profile
+7d8c83c8b9c9378bb49f232cc74d403527baa031 4e6dd791185c36bfef0ebfdae57c59cb52ffc5b8 Amirhosein Najafian <awmirhoseinnajafian@gmail.com> 1797367124 +0330	pull --rebase origin main (start): checkout 4e6dd791185c36bfef0ebfdae57c59cb52ffc5b8
+4e6dd791185c36bfef0ebfdae57c59cb52ffc5b8 40dc295598dee73d330d45fbdb6edef5357676f3 Amirhosein Najafian <awmirhoseinnajafian@gmail.com> 1797367124 +0330	pull --rebase origin main (pick): Build animated GitHub profile
+40dc295598dee73d330d45fbdb6edef5357676f3 40dc295598dee73d330d45fbdb6edef5357676f3 Amirhosein Najafian <awmirhoseinnajafian@gmail.com> 1797367124 +0330	pull --rebase origin main (finish): returning to refs/heads/main
+40dc295598dee73d330d45fbdb6edef5357676f3 3d9e2a1db3e5ce49d2dfb6949c7c86efa5f7fc86 Amirhosein Najafian <awmirhoseinnajafian@gmail.com> 1797368592 +0330	commit: Build animated GitHub profile
+3d9e2a1db3e5ce49d2dfb6949c7c86efa5f7fc86 551134dec4316c9af84c23306d9ec079da0f6142 Amirhosein Najafian <awmirhoseinnajafian@gmail.com> 1797368620 +0330	pull --rebase origin main (start): checkout 551134dec4316c9af84c23306d9ec079da0f6142
+551134dec4316c9af84c23306d9ec079da0f6142 2995094b819d1de7b341334ac16588ccb92a3752 Amirhosein Najafian <awmirhoseinnajafian@gmail.com> 1797368620 +0330	pull --rebase origin main (pick): Build animated GitHub profile
+2995094b819d1de7b341334ac16588ccb92a3752 2995094b819d1de7b341334ac16588ccb92a3752 Amirhosein Najafian <awmirhoseinnajafian@gmail.com> 1797368620 +0330	pull --rebase origin main (finish): returning to refs/heads/main

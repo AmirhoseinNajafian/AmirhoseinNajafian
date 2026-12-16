@@ -5,7 +5,7 @@ import { baseMotionCss, delayStyle } from "../lib/motion.js";
 const H = 132;
 
 /** Streaks from the fetched calendar only. Days after `today` are ignored. */
-export function summarizeStreak(calendar, today = "2026-12-16") {
+export function summarizeStreak(calendar, today = new Date().toISOString().slice(0, 10)) {
   const days = [...(calendar.contributions || [])]
     .filter((d) => d.date <= today)
     .sort((a, b) => (a.date < b.date ? -1 : 1));

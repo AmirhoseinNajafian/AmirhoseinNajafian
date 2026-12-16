@@ -15,6 +15,7 @@ const required = [
   "stats.svg",
   "languages.svg",
   "streak.svg",
+  "contrib.svg",
   "projects-heading.svg",
   "project-awmir.svg",
   "project-gramph.svg",

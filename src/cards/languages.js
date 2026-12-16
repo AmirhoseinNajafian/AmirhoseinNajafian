@@ -1,5 +1,5 @@
 import { HALF, PAD, CELL, MONO } from "../theme.js";
-import { svgDoc, text, square, rect } from "../lib/svg.js";
+import { svgDoc, text, square } from "../lib/svg.js";
 import { baseMotionCss, delayStyle } from "../lib/motion.js";
 
 const H = 168;
@@ -11,8 +11,7 @@ export function renderLanguages(profile, palette) {
       const y = 46 + i * 28;
       return `<g class="rise" ${delayStyle(90 + i * 60)}>
         ${square(PAD, y, CELL, palette.levels[4 - (i % 4)])}
-        ${rect(PAD + CELL + 8, y + 3, 8 + i * 18, CELL - 4, palette.accent)}
-        ${text(name, PAD + CELL + 8 + 8 + i * 18 + 8, y + 10, {
+        ${text(name, PAD + CELL + 10, y + 10, {
           size: 13,
           weight: 600,
           fill: palette.ink,

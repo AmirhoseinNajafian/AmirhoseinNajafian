@@ -52,7 +52,9 @@ function normalize(raw, sample = false) {
     ? raw.contributions
     : [];
   // Keep last ~53 weeks
-  const sorted = [...contributions].sort((a, b) =>
+  // The API returns whole calendar years, so drop days that have not happened yet.
+  const today = new Date().toISOString().slice(0, 10);
+  const sorted = contributions.filter((d) => d.date <= today).sort((a, b) =>
     a.date < b.date ? -1 : a.date > b.date ? 1 : 0
   );
   const lastYear = sorted.slice(-53 * 7);
@@ -66,18 +68,7 @@ function normalize(raw, sample = false) {
 }
 
 export async function loadContributions(username) {
-  // 1) Prefer cached file from a previous successful fetch / CI
-  try {
-    const cached = JSON.parse(await readFile(DATA_PATH, "utf8"));
-    if (cached?.contributions?.length) {
-      const sample = Boolean(cached.sample);
-      return normalize(cached, sample);
-    }
-  } catch {
-    // continue
-  }
-
-  // 2) Public third-party contributions API (no token)
+  // Live first: public third-party contributions API (no token)
   try {
     const url = `https://github-contributions-api.jogruber.de/v4/${encodeURIComponent(username)}`;
     const res = await fetch(url, {
@@ -106,6 +97,17 @@ export async function loadContributions(username) {
     }
   } catch {
     // fall through to sample
+  }
+
+  // Fetch failed: reuse the last good file
+  try {
+    const cached = JSON.parse(await readFile(DATA_PATH, "utf8"));
+    if (cached?.contributions?.length) {
+      const sample = Boolean(cached.sample);
+      return normalize(cached, sample);
+    }
+  } catch {
+    // continue
   }
 
   const sample = sampleCalendar();

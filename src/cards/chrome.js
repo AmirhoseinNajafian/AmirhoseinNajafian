@@ -1,6 +1,7 @@
-import { WIDTH, PAD, CELL, MONO } from "../theme.js";
+import { WIDTH, PAD, CELL, GAP, MONO } from "../theme.js";
 import { svgDoc, text, square } from "../lib/svg.js";
 import { baseMotionCss, delayStyle } from "../lib/motion.js";
+import { icon } from "../lib/icons.js";
 
 export function renderHeading(title, palette) {
   const height = 52;
@@ -28,22 +29,18 @@ export function renderHeading(title, palette) {
 }
 
 export function renderFooter(profile, palette) {
-  const height = 72;
+  const height = 96;
+  const step = CELL + GAP;
+  const count = Math.floor((WIDTH - PAD * 2 + GAP) / step);
+  // A contribution-style wave that keeps rolling.
+  const wave = Array.from({ length: count }, (_, i) => {
+    const level = 1 + Math.round(1.5 + 1.5 * Math.sin(i / 3));
+    return `<g class="pulse" style="animation-delay:${-i * 110}ms">${square(PAD + i * step, 22, CELL, palette.levels[level])}</g>`;
+  }).join("");
   const body = [
-    `<g class="pulse">${square(PAD, 30, CELL, palette.accent)}</g>`,
-    text(profile.name, PAD + CELL + 10, 34, {
-      size: 14,
-      weight: 700,
-      fill: palette.ink,
-      family: MONO,
-      cls: "fade",
-    }),
-    text(`${profile.role}  ·  ${profile.location}`, PAD + CELL + 10, 52, {
-      size: 12,
-      fill: palette.muted,
-      cls: "fade",
-      extra: delayStyle(120),
-    }),
+    wave,
+    text(profile.name, PAD, 62, { size: 14, weight: 700, fill: palette.ink, family: MONO }),
+    text(`${profile.role}  ·  ${profile.location}`, PAD, 80, { size: 12, fill: palette.muted }),
   ].join("");
 
   return svgDoc({
@@ -62,8 +59,8 @@ export function renderSocial(link, palette) {
   const height = 56;
   const body = [
     `<g class="pop" ${delayStyle(60)}>
-      ${square(16, 22, CELL, palette.accent)}
-      ${text(link.label, 16 + CELL + 10, 33, {
+      ${icon(link.label, 18, 18, 20, palette)}
+      ${text(link.label, 50, 33, {
         size: 14,
         weight: 700,
         fill: palette.ink,

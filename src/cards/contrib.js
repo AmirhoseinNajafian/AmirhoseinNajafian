@@ -40,7 +40,7 @@ export function renderContrib(calendar, palette, profile) {
         return;
       }
       const level = Math.max(0, Math.min(4, day.level ?? 0));
-      const fill = palette.levels[level];
+      const fill = level ? palette.levels[level] : palette.grid;
       const delay = 40 + (wi + di) * 8;
       cells.push(
         `<g class="cell" ${delayStyle(delay)}>${square(x, y, CELL, fill)}</g>`
@@ -61,7 +61,7 @@ export function renderContrib(calendar, palette, profile) {
           WIDTH - PAD - (5 - i) * (CELL + 2) - 36,
           legendY - 9,
           CELL,
-          palette.levels[lvl]
+          lvl ? palette.levels[lvl] : palette.grid
         )
     )
     .join("");

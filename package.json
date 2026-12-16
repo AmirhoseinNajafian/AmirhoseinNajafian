@@ -8,9 +8,14 @@
     "generate": "node src/generate.js",
     "validate": "node src/validate.js",
     "preview": "node src/preview.js",
-    "build": "node src/generate.js && node src/validate.js && node src/preview.js"
+    "build": "node src/generate.js && node src/validate.js && node src/preview.js",
+    "portrait": "node src/build-portrait.js",
+    "check": "node src/check-readme.js"
   },
   "engines": {
     "node": ">=18"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.6"
   }
 }

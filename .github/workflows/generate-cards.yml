@@ -26,6 +26,8 @@ jobs:
           node-version: "20"
 
       - name: Generate, validate, preview
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: npm run build
 
       - name: Commit updated cards

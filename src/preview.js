@@ -15,6 +15,7 @@ const CARDS = [
   "stats",
   "languages",
   "streak",
+  "contrib",
   "projects-heading",
   "project-awmir",
   "project-gramph",
@@ -41,6 +42,7 @@ function assembled(mode) {
         <figure data-mode="${mode}">${img(mode, "languages", "Languages")}</figure>
       </div>
       ${img(mode, "streak", "Streak")}
+      ${img(mode, "contrib", "Contributions")}
       ${img(mode, "projects-heading", "Projects")}
       <div class="pair">
         <figure data-mode="${mode}">${img(mode, "project-awmir", "AWMIR.IR")}</figure>

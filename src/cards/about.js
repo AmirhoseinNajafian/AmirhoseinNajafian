@@ -4,7 +4,7 @@ import { baseMotionCss, delayStyle } from "../lib/motion.js";
 
 export function renderAbout(profile, palette) {
   const commits = profile.about;
-  const top = PAD + 28;
+  const top = PAD + 46;
   const rows = [];
 
   let yCursor = top;
@@ -51,7 +51,7 @@ export function renderAbout(profile, palette) {
       family: MONO,
       cls: "fade",
     }),
-    text("newest first", WIDTH - PAD, PAD + 14, {
+    text("about me", WIDTH - PAD, PAD + 14, {
       size: 11,
       fill: palette.faint,
       anchor: "end",

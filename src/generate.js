@@ -4,6 +4,8 @@ import { fileURLToPath } from "node:url";
 import { profile } from "./config.js";
 import { getPalette } from "./theme.js";
 import { loadContributions } from "./lib/fetch-contrib.js";
+import { loadGitHubUser } from "./lib/fetch-user.js";
+import { esc } from "./lib/svg.js";
 import { renderHeader } from "./cards/header.js";
 import { renderAbout } from "./cards/about.js";
 import { renderStack } from "./cards/stack.js";
@@ -20,7 +22,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 function picture(name, alt, width = "100%") {
   return `<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/${name}.svg" />
-  <img src="./cards/light/${name}.svg" width="${width}" alt="${alt}" />
+  <img src="./cards/light/${name}.svg" width="${width}" alt="${esc(alt)}" />
 </picture>`;
 }
 
@@ -30,86 +32,34 @@ function linkedPicture(href, name, alt, width = "100%") {
 </a>`;
 }
 
-function cell(inner, width) {
-  return `<td width="${width}" valign="top">${inner}</td>`;
-}
-
 function buildReadme() {
-  const projectRows = [];
-  for (let i = 0; i < profile.projects.length; i += 2) {
-    const left = profile.projects[i];
-    const right = profile.projects[i + 1];
-    const leftCell = cell(
-      linkedPicture(left.url, `project-${left.id}`, left.name, "100%"),
-      "49%"
-    );
-    const rightCell = right
-      ? cell(
-          linkedPicture(right.url, `project-${right.id}`, right.name, "100%"),
-          "49%"
-        )
-      : `<td width="49%"></td>`;
-    projectRows.push(`<tr>\n${leftCell}\n${rightCell}\n</tr>`);
-  }
-
-  const socialCells = profile.links
-    .map((link) =>
-      cell(
-        linkedPicture(link.url, `social-${link.id}`, link.label, "100%"),
-        "23%"
-      )
-    )
+  const who = `${profile.name}, ${profile.role}, ${profile.location}`;
+  const g = profile.github;
+  const projects = profile.projects
+    .map((p) => linkedPicture(p.url, `project-${p.id}`, `${p.name}: ${p.description}`, "49%"))
     .join("\n");
+  const socials = profile.links
+    .map((link) => linkedPicture(link.url, `social-${link.id}`, link.label, "23%"))
+    .join("\n");
+  const textLinks = profile.links.map((l) => `<a href="${l.url}">${l.label}</a>`).join(" &nbsp; ");
 
-  return `<div align="center">
+  const sections = [
+    picture("header", `Square-pixel portrait of ${profile.fullName}. ${who}. ${profile.intro}`),
+    `<p>${textLinks}</p>`,
+    picture("about", `About me: ${profile.about.map((c) => c.message).join(" ")}`),
+    picture("stack", `Tech stack: ${profile.stack.join(", ")}`),
+    [
+      picture("stats", `GitHub stats: ${g.publicRepos} public repositories, ${g.followers} followers, ${g.following} following`, "49%"),
+      picture("languages", `Languages: ${profile.languages.join(", ")}`, "49%"),
+    ].join("\n"),
+    picture("streak", `${profile.name} contribution streak`),
+    picture("contrib", `${profile.name} contribution graph`),
+    `${picture("projects-heading", "Projects")}\n\n${projects}`,
+    socials,
+    picture("footer", who),
+  ];
 
-${picture("header", `${profile.name}, ${profile.role}, ${profile.location}`, "100%")}
-
-<br/>
-
-${picture("about", `About ${profile.name}: building AWMIR.IR, learning full-stack development, Factormee and GRAMPH, started in ${profile.startYear}`, "100%")}
-
-<br/>
-
-${picture("stack", `Tech stack: ${profile.stack.join(", ")}`, "100%")}
-
-<br/>
-
-<table>
-<tr>
-${cell(picture("stats", `${profile.name} GitHub stats: ${profile.github.publicRepos} public repositories, ${profile.github.followers} ${profile.github.followers === 1 ? "follower" : "followers"}, ${profile.github.following} following`, "100%"), "49%")}
-${cell(picture("languages", `Languages: ${profile.languages.join(", ")}. No percentages because public repositories report no language bytes.`, "100%"), "49%")}
-</tr>
-</table>
-
-<br/>
-
-${picture("streak", `${profile.name} contribution streak from the public calendar`, "100%")}
-
-<br/>
-
-${picture("projects-heading", "Projects", "100%")}
-
-<br/>
-
-<table>
-${projectRows.join("\n")}
-</table>
-
-<br/>
-
-<table>
-<tr>
-${socialCells}
-</tr>
-</table>
-
-<br/>
-
-${picture("footer", `${profile.name}, ${profile.role}, ${profile.location}`, "100%")}
-
-</div>
-`;
+  return `<div align="center">\n\n${sections.join("\n\n<br/><br/>\n\n")}\n\n</div>\n`;
 }
 
 async function writeCard(mode, name, svg) {
@@ -121,6 +71,7 @@ async function writeCard(mode, name, svg) {
 }
 
 async function main() {
+  profile.github = await loadGitHubUser(profile.username, profile.github);
   const calendar = await loadContributions(profile.username);
   const modes = ["light", "dark"];
   const written = [];
@@ -160,7 +111,7 @@ async function main() {
   console.log(
     calendar.sample
       ? "Contribution data: Sample data (labeled on card)."
-      : `Contribution data: ${calendar.total} contributions (live).`
+      : `Contribution data: ${calendar.total} contributions (real data).`
   );
   console.log("Wrote README.md");
 }
