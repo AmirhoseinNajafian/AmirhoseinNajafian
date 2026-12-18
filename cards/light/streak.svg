@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="850" height="140" viewBox="0 0 850 140" role="img" aria-labelledby="title desc">
   <title id="title">AWMIR contribution streak</title>
-  <desc id="desc">Current streak: 2 days. Longest streak: 2 days. 6 active days. 60 contributions. Last contribution 2026-12-16.</desc>
+  <desc id="desc">Current streak: 0 days. Longest streak: 2 days. 6 active days. 60 contributions. Last contribution 2026-12-16.</desc>
   <defs>
     <clipPath id="cardClip">
       <rect width="850" height="140" rx="12" ry="12"/>
@@ -59,7 +59,7 @@
     <text x="24" y="28" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#1f2328" text-anchor="start" class="fade" >STREAK</text><text x="826" y="28" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="11" font-weight="400" fill="#8c959f" text-anchor="end" class="fade" >last contribution 2026-12-16</text><g class="pop" style="animation-delay:80ms">
         <rect x="24.5" y="46.5" width="187.5" height="69" rx="10" fill="#ffffff" stroke="#d0d7de"/>
         <rect x="188.5" y="58" width="11" height="11" fill="#ffcece" rx="2.5"/>
-        <text x="38" y="80" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="22" font-weight="700" fill="#1f2328" text-anchor="start" >2</text>
+        <text x="38" y="80" font-family="ui-monospace,SFMono-Regular,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="22" font-weight="700" fill="#1f2328" text-anchor="start" >0</text>
         <text x="38" y="102" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#656d76" text-anchor="start" >Current streak</text>
       </g><g class="pop" style="animation-delay:160ms">
         <rect x="229" y="46.5" width="187.5" height="69" rx="10" fill="#ffffff" stroke="#d0d7de"/>
