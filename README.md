@@ -23,7 +23,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/stats.svg" />
-  <img src="./cards/light/stats.svg" width="49%" alt="GitHub stats: 3 public repositories, 3 followers, 3 following" />
+  <img src="./cards/light/stats.svg" width="49%" alt="GitHub stats: 3 public repositories, 3 followers, 5 following" />
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/languages.svg" />
